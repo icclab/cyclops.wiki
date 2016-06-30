@@ -1,5 +1,5 @@
 ## Quick install
-If you intend to run everything in the same machine just use `bash install_dependencies.sh`
+If you intend to run everything in the same machine just run `bash install_dependencies.sh`
 
 ## Individual scripts
 You can of course deploy all micro services on separate machines and only install subset of dependencies by using the following installation scripts (for Ubuntu/Debian).
