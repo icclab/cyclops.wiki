@@ -14,7 +14,7 @@ The RCB Cyclops framework is a collection of UDR, RC and Billing micro services
 * Configuration and deployment
 * Logging structure and auditing
 * HTTP RESTful API interface guide
-* Rating, Charging and billing workflow
+* Rating, Charging and Billing workflow
 * How to register your own data structures
 * How to write and execute your own commands
 
