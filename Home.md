@@ -1,7 +1,7 @@
 ### Prerequisites
 * Java 8 and Maven 3
 * InfluxDB, Hibernate and RabbitMQ
-* How to install everything locally all at once
+* How to [install everything locally](https://github.com/icclab/cyclops/wiki/Dependencies) all at once
 
 ### Collectors
 * CloudStack
