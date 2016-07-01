@@ -33,7 +33,7 @@ To have the logging system enabled you need to run the following:
 Then all CloudStack collector logs will be stored in <code>/var/log/cyclops/cloudstack/</code> directory.
 
 ## Deployment
-Once all the prerequisites are installed and CloudStack collector is properly configured you can start using it.
+Once all prerequisites are installed and collector is configured you can start using it.
 
 ### Run the JAR file
 In order to run CloudStack collector as embedded JAR just run it via:
