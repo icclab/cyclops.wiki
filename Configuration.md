@@ -1,6 +1,8 @@
 ## Installation
 Before any configuration can take place you need to make sure all dependencies are [installed](https://github.com/icclab/cyclops/wiki/Dependencies).
 
+If you want to have logging enabled, consult this [guide](https://github.com/icclab/cyclops/wiki/Logging).
+
 ## Configuration
 For RCB Cyclops framework and its individual micro services (UDR, RC and Billing) to function properly, the following needs to be configured. If you are running the whole framework on the same machine as its dependencies, you don't need to configure anything, as defaults (localhost) will be used.
 
