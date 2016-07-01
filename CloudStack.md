@@ -23,12 +23,12 @@ If you are running RabbitMQ and Hibernate (PostgreSQL) on the same machine as Cl
 ### Bindings
 Before starting CloudStack usage collection it is paramount to bind its exchanges to the RCB Cyclops queues. In order to do so simply run the following script and provide server's location and port RabbitMQ admin is listening on:
 
-* bash install/setup_bindings.sh localhost 15672
+* <code>bash install/setup_bindings.sh localhost 15672</code>
 
 ### Logging
 To have the logging system enabled you need to run the following:
 
-* bash install/setup_logging.sh
+* <code>bash install/setup_logging.sh</code>
   
 Then all CloudStack collector logs will be stored in <code>/var/log/cyclops/cloudstack/</code> directory.
 
@@ -38,15 +38,15 @@ Once all prerequisites are installed and collector is configured you can start u
 ### Run the JAR file
 In order to run CloudStack collector as embedded JAR:
 
-* java -jar bin/cloudstack.jar config/cloudstack.conf
+* <code>java -jar bin/cloudstack.jar config/cloudstack.conf [port]</code>
 
-If you don't want to use the default port from configuration file, you can optionally specify one by adding it as parameter in the command line.
+If you don't want to use the default port from configuration file, you can optionally specify one by adding it as parameter.
 
 ### Compile from the source code
 If you want to compile the code on your own and your environment already has Java 8 and Maven 3 present, simply execute the following commands:
 
-* cd install
-* bash compile.sh
+* <code>cd install</code>
+* <code>bash compile.sh</code>
   
 You will find the compiled JAR embedded file in the <code>bin</code> subdirectory.
 
