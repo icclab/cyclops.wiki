@@ -1,1 +1,1 @@
-Soon to come!
+Coming very soon!
