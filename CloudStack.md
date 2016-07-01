@@ -56,3 +56,9 @@ After the CloudStack collector has started it will start collecting usage record
 The CloudStack collector operates based on internal scheduler, in order to periodically ask CloudStack for new usage records. These records are then processed, harmonised and broadcasted to RCB Cyclops (based on available bindings).
 
 If you want to make sure internal scheduler is running, or you want to manually force a pull, you can do so by querying HTTP RESTful API interface:
+
+* http://location:port/scheduler/status - check for status
+* http://location:port/scheduler/force - request update
+* http://location:port/scheduler/restart - reschedule updates
+* http://location:port/scheduler/stop - stop usage collection
+* http://location:port/scheduler/start - start usage collection
