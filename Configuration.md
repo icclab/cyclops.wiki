@@ -19,7 +19,7 @@ Because of the nature of ingested and processed data the RCB Cyclops is working 
 On top of the regular connection settings, these specific configuration parameters are present:
 
 * **InfluxDBTSDB**=_cyclops.name_ - database where time series data will be stored
-* **InfluxDBDefaultMeasurement**=_unknown_ - name of the default measurement if <code>_class</code> field is omitted
+* **InfluxDBDefaultMeasurement**=_unknown_ - name if <code>_class</code> field is omitted
 * **InfluxDBPageSizeLimit**=_500_ - page limit size to guarantee performant queries
 
 ### RabbitMQ
