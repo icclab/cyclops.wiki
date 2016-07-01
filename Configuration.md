@@ -14,5 +14,12 @@ All micro services are offering RESTful API either over <code>address:port</code
 If you are orchestrating instantiation of individual services yourself, you can specify the port on the command line by passing it a numeric parameter (read more in [deployment guide](https://github.com/icclab/cyclops/wiki/Deployment)).
 
 ### InfluxDB
+Because of the nature of ingested and processed data the RCB Cyclops is working with time series databases. Once again, if you are running everything on the same machine and this database is accessible over localhost, you don't need to configure anything. 
+
+On top of the regular connection settings, these specific configuration parameters are present:
+
+* **InfluxDBTSDB**=_cyclops.name_ - database where time series data will be stored
+* **InfluxDBDefaultMeasurement**=_unknown_ - name of the default measurement if <code>_class</code> field is omitted
+* **InfluxDBPageSizeLimit**=_500_ - page limit size to guarantee performant queries
 
 ### RabbitMQ
