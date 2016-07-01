@@ -8,8 +8,8 @@ You can specify different static rates for classes of your selection, as well as
 
 Like for example with default rate and CloudStackIPUsageData:
 
-    Default=1.7
-    CloudStackIPUsageData=0.5
+    DefaultRate=0.5
+    CloudStackIPUsageData=0.75
 
 ## Deployment
 The Static rating micro service is part of the core RCB Cyclops framework and therefore can be easily deployed using the following [guide](https://github.com/icclab/cyclops/wiki/Deployment).
