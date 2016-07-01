@@ -30,8 +30,18 @@ If you see that what you've received is just a first page of many, you can simpl
 * _http://address:port/measurement/CloudStackIPUsageData?account=martin**&page=2**_
 
 ### Date range
+Optionally you can also specify _from_ and _to_ parameters, either both of them, or just one:
+
+* _http://address:port/measurement/name**?from=1451650521**_
+* _http://address:port/measurement/name**?to=1467375357**_
+* _http://address:port/measurement/name**?from=1451650521&to=1467375357**_
+
+The timestamp format is a well known [Unix time](https://en.wikipedia.org/wiki/Unix_time), where the API query interface expects this time to be provided in seconds.
 
 ### Slicing data
+As was already hinted in the previous example, all the queries are with the standard URL encoding, allowing for more than just one parameter to be provided. You can therefore very easily query for combination of different parameters, effectively slicing data based on provided fields/tags.
+
+* _http://address:port/measurement/name**?account=martin&meter=CPU**_
 
 ## Status
 At any time you can request statistics about the individual micro services, telling you how many times a certain endpoint was queried, as well as what is the running average of latency in fulfilling certain API requests. Keep in mind that by accessing this statistics they get reseted and therefore start counting from zero again. You can use this to build an overall picture about the performance characterisation of your RCB Cyclops deployment.
