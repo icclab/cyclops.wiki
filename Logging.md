@@ -1,4 +1,4 @@
-Understanding what is happening with individual micro services is very important and for that reason the framework offers an advanced logging structure.
+Understanding what is happening with the micro services is very important and for that reason RCB Cyclops offers an advanced logging.
 
 In order to enable logging for the whole framework, first you need to run the following command:
 
