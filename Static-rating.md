@@ -6,7 +6,9 @@ You can specify different static rates for classes of your selection, as well as
 
 * **Class**=_rate_
 
-What happens behind the scenes, how are classes recognised (based on JSON messages with <code>_class</code> field), as well as where created charge records go, all of it is explained in the Rating-Charging-Billing [workflow guide](https://github.com/icclab/cyclops/wiki/RCB-workflow).
+What happens behind the scenes, how are classes recognised (based on JSON messages with <code>_class</code> field), as well as where created charge records go, all of it is explained in the Rating-Charging-Billing [workflow guide](https://github.com/icclab/cyclops/wiki/RCB-workflow)
+
+If you are developing your own usage collector, you may be interested in reading more about the class identification in the [following tutorial](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector)
 
 ## Deployment
-and [deployment](https://github.com/icclab/cyclops/wiki/Deployment) 
+The Static rating micro service is part of the core RCB Cyclops framework and therefore can be easily deployed using the [following guide](https://github.com/icclab/cyclops/wiki/Deployment)
