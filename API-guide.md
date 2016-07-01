@@ -12,7 +12,7 @@ In order to guarantee that all API queries are performant (based on administrato
 If you are running autoscaler or are scaling in/out containers, effectively spawning new instances on peak loads, you can easily parallelise these queries and ask for more than just one page at the time. You will still need to collect all the data for queries you want to execute manually and traverse all the pages, in order to have a guarantee that micro services will have desired performance.
 
 ## Version
-To see what version of the RCB Cyclops micro service you are running, visit the following endpoint:
+To see what version of the RCB Cyclops micro service you are running, visit this endpoint:
 
 * _http://address:port/_
 
