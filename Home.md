@@ -3,12 +3,6 @@
 * InfluxDB, Hibernate and RabbitMQ
 * How to [install everything locally](https://github.com/icclab/cyclops/wiki/Dependencies) all at once
 
-### Collectors
-* [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack)
-* [OpenStack Events](https://github.com/icclab/cyclops/wiki/OpenStack-Events)
-* [OpenStack Ceilometer](https://github.com/icclab/cyclops/wiki/OpenStack-Ceilometer)
-* How to [add your own](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector) collector
-
 ### Core components
 The RCB Cyclops framework is a collection of UDR, RC and Billing micro services
 * [Configuration](https://github.com/icclab/cyclops/wiki/Configuration) and [deployment](https://github.com/icclab/cyclops/wiki/Deployment)
@@ -18,6 +12,12 @@ The RCB Cyclops framework is a collection of UDR, RC and Billing micro services
 * How to [register your own](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) data structures
 * How to [write and execute](https://github.com/icclab/cyclops/wiki/Executing-commands) your own commands
 * What to do when something is [not working](https://github.com/icclab/cyclops/wiki/Troubleshooting) as advertised
+
+### Collectors
+* [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack)
+* [OpenStack Events](https://github.com/icclab/cyclops/wiki/OpenStack-Events)
+* [OpenStack Ceilometer](https://github.com/icclab/cyclops/wiki/OpenStack-Ceilometer)
+* How to [add your own](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector) collector
 
 ### Supporting services
 * [Static rating](https://github.com/icclab/cyclops/wiki/Static-rating) - used in RC micro service as a rating function
