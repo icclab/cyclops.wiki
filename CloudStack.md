@@ -58,7 +58,7 @@ If you don't want to use the default port from configuration file, you can optio
 ### Compile from the source code
 If you want to compile the code on your own and your environment already has Java 8 and Maven 3 present, simply execute the following commands:
 
-* <code>cd install</code>
+* <code>cd scripts</code>
 * <code>bash compile.sh</code>
   
 You will find the compiled JAR embedded file in the <code>bin</code> subdirectory.
