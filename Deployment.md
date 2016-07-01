@@ -21,3 +21,9 @@ All the micro services follow the same way of execution, where you can simply in
 * <code>java -jar microservice.jar configuration.conf [port]</code>
 
 You will find each micro service precompiled as an embedded JAR file inside of <code>bin</code> subdirectories.
+
+### Compile from source
+If you've changed the source code, or you simply cannot use precompiled binary files (which were made available for Ubuntu/Debian) you can easily recompile everything. To do so, please navigate into respective subfolders and either use <code>scripts/compile.sh</code> script or execute the following:
+
+* <code>mvn dependency:tree</code>
+* <code>mvn package assembly:single</code>
