@@ -6,9 +6,13 @@ You can specify different static rates for classes of your selection, as well as
 
 * **Class**=_rate_
 
-What happens behind the scenes, how are classes recognised (based on JSON messages with <code>_class</code> field), as well as where created charge records go, all of it is explained in the Rating-Charging-Billing [workflow guide](https://github.com/icclab/cyclops/wiki/RCB-workflow)
-
-If you are developing your own usage collector, you may be interested in reading more about the class identification in the [following tutorial](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector)
-
 ## Deployment
-The Static rating micro service is part of the core RCB Cyclops framework and therefore can be easily deployed using the [following guide](https://github.com/icclab/cyclops/wiki/Deployment)
+The Static rating micro service is part of the core RCB Cyclops framework and therefore can be easily deployed using the following [guide](https://github.com/icclab/cyclops/wiki/Deployment).
+
+## Extensibility
+Generally what we are doing here is a simple rating function, which we implemented it in Java, expecting data on RabbitMQ queue which we bind with UDR exchange, and publishing calculated records back via its exchange we bind with CDR data queue.
+
+If you follow these steps you can write your own rating function (in a language of your choosing) and simply connect it to the whole Rating-Charging-Billing [workflow](https://github.com/icclab/cyclops/wiki/RCB-workflow).
+
+If you are developing your own usage collector, you may be interested in reading more about the class identification in the following [tutorial](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector).
+
