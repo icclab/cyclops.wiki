@@ -29,7 +29,7 @@ It is paramount to set up RabbitMQ and its binding properly, as all RCB Cyclops 
 
 However, if you decide to host the RabbitMQ on separate server, you will need to bind it via
 
-* <code>bash install/setup_bindings.sh address port</code>
+    bash install/setup_bindings.sh address port
 
 And configure individual core micro services (as well as your usage collectors) to connect to this RabbitMQ installation. To understand more about how individual flow of communication happens (data published on exchanges and consumed over queues) inspect <code>setup_bindings.sh</code> script.
 
