@@ -13,7 +13,7 @@ The RCB Cyclops framework is a collection of UDR, RC and Billing micro services
 * How to [write and execute](https://github.com/icclab/cyclops/wiki/Executing-commands) your own commands
 * What to do when something is [not working](https://github.com/icclab/cyclops/wiki/Troubleshooting) as advertised
 
-### Collectors
+### Usage collectors
 * [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack)
 * [OpenStack Events](https://github.com/icclab/cyclops/wiki/OpenStack-Events)
 * [OpenStack Ceilometer](https://github.com/icclab/cyclops/wiki/OpenStack-Ceilometer)
