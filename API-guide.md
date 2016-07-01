@@ -43,6 +43,6 @@ You can easily combine them and slice data accordingly:
 
 * _http://address:port/measurement/CloudStackCDR?meter=VMUsage&account=martin_
 
-If you see that what you've received is just a first page of many, you can simply add another parameter:
+If you see that what you've received is just a first page of many, you can simply add _page_:
 
 * _http://address:port/measurement/CloudStackIPUsageData?account=martin.kti&page=2_
