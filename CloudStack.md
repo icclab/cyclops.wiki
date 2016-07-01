@@ -1,1 +1,36 @@
-Coming very soon!
+## Installation
+The RCB Cyclops works with your CloudStack deployment out of the box, utilising its usage 
+### Configuration
+For CloudStack collector to function properly you will need to edit <code>config/cloudstack.conf</code> file and specify your CloudStack credentials, as well as RabbitMQ and Hibernate connection settings, both of which can be accessed remotely. You can also specify on which port server should be listening or what date will be used for the first import.
+
+Even though the <code>config/cloudstack.conf</code> file is commented, it is still important to pay attention to:
+
+* **CloudStackURL**=_https://url_
+* **CloudStackAPIKey**=_apikey_
+* **CloudStackSecretKey**=_secretkey_
+
+You can also specify what is the first day of import by providing YYYY-MM-DD date:
+
+* **CloudStackFirstImport**=_2016-06-29_
+
+By default the server port is 4573, but you can change it easily:
+
+* **ServerHTTPPort**=_4573_
+
+If you are running RabbitMQ and Hibernate (PostgreSQL) on the same machine as CloudStack collector, then you can left other configuration parameter untouched, as they already point to the localhost.
+
+### Bindings
+Before starting CloudStack usage collection it is paramount to bind its exchanges to the RCB Cyclops queues. In order to do so simply run the following script and provide server's location and port RabbitMQ admin is listening on:
+
+* bash install/setup_bindings.sh localhost 15672
+
+### Logging
+To have the logging system enabled you need to run the following:
+
+* bash install/setup_logging.sh
+  
+Then all CloudStack collector logs will be stored in <code>/var/log/cyclops/cloudstack/</code> directory.
+
+## Deployment
+
+## API guide
