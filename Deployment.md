@@ -14,4 +14,5 @@ In order to terminate micro services just run the following command:
 * <code>bash stop_cyclops.sh</code>
 
 ## Run separately
-If you decide to run individual micro services separately, or you want to orchestrate them in a distributed manner, make sure all [configuration files](https://github.com/icclab/cyclops/wiki/Configuration) are up to date and point where you have InfluxDB and RabbitMQ 
+If you decide to run individual micro services separately, or you want to orchestrate them in a distributed manner, make sure all [configuration files](https://github.com/icclab/cyclops/wiki/Configuration) are up to date and point where you have InfluxDB and RabbitMQ servers.
+
