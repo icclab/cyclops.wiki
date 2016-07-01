@@ -14,8 +14,8 @@ All logs are stored in <code>/var/log/cyclops/</code> folder, with separate subf
 
 * **errors.log** - server failures
 * **trace.log** - server execution
-* **timeseries.log** - 
-* **rest.log** - 
-* **dispatch.log** - broadcasted and published 
-* **data.log** - ingested and consumed data
+* **timeseries.log** - database persistence
+* **rest.log** - HTTP API queries
+* **dispatch.log** - published messages
+* **data.log** - ingested data frames
 * **commands.log** - executed commands
