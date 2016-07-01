@@ -34,3 +34,11 @@ If you want to see the list of persisted measurements that are available to you,
 In order to request a certain measurement to be displayed (with pagination support):
 
 * _http://address:port/measurement/name_
+
+All the fields and tags you have stored for a particular measurement are accessible and you can utilise them in order to query for a specific subset of data, like for example an _account_ like this:
+
+* _http://address:port/measurement/CloudStackIPUsageData?account=martin.kti
+
+You can easily combine them and slice data accordingly:
+
+* _http://address:port/measurement/CloudStackCDR?meter=CloudStackIPUsageData&account=martin.kti
