@@ -1,5 +1,5 @@
 ## Installation
-In order to start using CloudStack collector, please follow these steps.
+In order to start using CloudStack collector with the RCB Cyclops, please read this page and follow its steps.
 
 ### Configuration
 For CloudStack collector to function properly you will need to edit <code>config/cloudstack.conf</code> file and specify your CloudStack credentials, as well as RabbitMQ and Hibernate connection settings, both of which can be accessed remotely. You can also specify on which port server should be listening or what date will be used for the first import.
