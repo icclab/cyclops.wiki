@@ -16,3 +16,8 @@ In order to terminate micro services just run the following command:
 ## Run separately
 If you decide to run individual micro services separately, or you want to orchestrate them in a distributed manner, make sure all [configuration files](https://github.com/icclab/cyclops/wiki/Configuration) are up to date and point where you have InfluxDB and RabbitMQ servers.
 
+All the micro services follow the same way of execution, where you can simply invoke the following command:
+
+* <code>java -jar microservice.jar configuration.conf [port]</code>
+
+You will find each micro service precompiled as an embedded JAR file inside of <code>bin</code> subdirectories.
