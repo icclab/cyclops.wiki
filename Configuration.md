@@ -29,7 +29,7 @@ However, if you decide to host the RabbitMQ on separate server, you will need to
 
 * <code>bash install/setup_bindings.sh address port</code>
 
-And configure individual core micro services (as well as your usage collectors) to connect to this RabbitMQ installation. To understand more about how individual flow of communication happens (data published on exchanges and consumed over queues) feel free to inspect the <code>setup_bindings.sh</code> script.
+And configure individual core micro services (as well as your usage collectors) to connect to this RabbitMQ installation. To understand more about how individual flow of communication happens (data published on exchanges and consumed over queues) inspect the <code>setup_bindings.sh</code> script.
 
 In case that you decided to access RabbitMQ remotely, UDR, RC (Rate and CDR), as well as Billing micro services will have to know about the new location via their configuration files.
 
