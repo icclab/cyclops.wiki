@@ -7,7 +7,7 @@ For RCB Cyclops framework and its individual micro services (UDR, RC and Billing
 In case that you are running the framework in a distributed manner, you will need to update configuration files of individual micro services to reflect your deployment. You can always find configuration files in the <code>config</code> subdirectories. For example UDR micro service would have configuration located at <code>cat core/udr/config/udr.conf</code>
 
 ### Server port
-All micro services are offering RESTful API either over <code>address:port</code> directly, or by registering to the load balancer. In any case, they are listening on a port that is specified in the configuration file as:
+All micro services are offering RESTful API either over <code>address:port</code> directly, or by registering to the load balancer. In any case, they are listening on a port that is specified in the configuration file:
 
 * **ServerHTTPPort**=_portnumber_
 
