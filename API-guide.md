@@ -39,6 +39,11 @@ All the fields and tags you have stored for a particular measurement are accessi
 
 * _http://address:port/measurement/CloudStackIPUsageData**?account=martin**_
 
+### Pagination
 If you see that what you've received is just a first page of many, you can simply add _page_:
 
 * _http://address:port/measurement/CloudStackIPUsageData?account=martin**&page=2**_
+
+### Date range
+
+### Slicing data
