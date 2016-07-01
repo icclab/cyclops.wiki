@@ -4,7 +4,7 @@ First make sure you've followed the [installation](https://github.com/icclab/cyc
 ## Specify your own rates
 You can specify different static rates for classes of your selection, as well as default rate for the rest. To do so, just open the <code>config/rate.conf</code> file and start editing defaults and adding your own rates in the following format (one per line):
 
-* **Class**=_rate_
+    Class=rate
 
 ## Deployment
 The Static rating micro service is part of the core RCB Cyclops framework and therefore can be easily deployed using the following [guide](https://github.com/icclab/cyclops/wiki/Deployment).
