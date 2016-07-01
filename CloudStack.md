@@ -51,3 +51,8 @@ If you want to compile the code on your own and your environment already has Jav
 You will find the compiled JAR embedded file in the <code>bin</code> subdirectory.
 
 ## API guide
+After the CloudStack collector has started it will start collecting usage records from your CloudStack deployment. If anything goes wrong, please refer to logs (they have logical structure).
+
+The CloudStack collector operates based on internal scheduler, in order to periodically ask CloudStack for new usage records. These records are then processed, harmonised and broadcasted to RCB Cyclops (based on available bindings).
+
+If you want to make sure internal scheduler is running, or you want to manually force a pull, you can do so by querying HTTP RESTful API interface:
