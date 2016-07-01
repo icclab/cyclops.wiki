@@ -14,7 +14,7 @@ If you are running autoscaler or are scaling in/out containers, effectively spaw
 ## Version
 To see what version of the RCB Cyclops micro service you are running, visit this endpoint:
 
-* _**http://address:port/**_
+* _http://address:port/_
 
 ## List
 In case that you need to programatically access the list of currently supported endpoints:
