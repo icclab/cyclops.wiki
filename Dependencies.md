@@ -12,12 +12,3 @@ The RCB Cyclops framework stores all time series data sets in InfluxDB, so you w
 
 ### Exchanges and queues
 The communication between individual micro services is done over AMQP, by utilising exchanges and queues, for which you will need a RabbitMQ server. You can install one by via the following `bash install/install_rabbitmq.sh` and binding it using `bash setup_bindings.sh`
-
-### Relational database
-Some micro services such as CloudStack collector and Rule engine also require an access to rational database. Even though you can deploy and use any backend database, the default database is PostgreSQL, which you can install with `bash install_postgresql.sh`
-
-Do not forget that if you are deploying PostgreSQL on a remote server, you will need to open default port 5432 and enable remote connections via editing the following files
-
-Adding `host  all  all 0.0.0.0/0 md5` to _/etc/postgresql/9.3/main/postgresql.conf_
-
-Adding `listen_addresses = '*'` to _/etc/postgresql/9.3/main/postgresql.conf_ 
