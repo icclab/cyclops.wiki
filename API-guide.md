@@ -14,7 +14,8 @@ If you are running autoscaler or are scaling in/out containers, effectively spaw
 ## List
 
 ## Status
-At any time you can 
+At any time you can request statistics about the individual micro services, telling you how many times a certain endpoint was queried, as well as what is the running average of latency in fulfilling certain API requests. Keep in mind that by accessing this statistics they get reseted and therefore start counting from zero again. You can use this to build an overall picture about the performance characterisation of your RCB Cyclops deployment.
 
+* _http://address:port/status_
 
 ## Measurements
