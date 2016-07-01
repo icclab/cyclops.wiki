@@ -17,7 +17,7 @@ To see what version of the RCB Cyclops micro service you are running, visit this
 * _http://address:port/_
 
 ## List
-In case that you need to programatically access the list of currently supported endpoints, just query the following:
+In case that you need to programatically access the list of currently supported endpoints:
 
 * _http://address:port/list_
 
@@ -27,3 +27,6 @@ At any time you can request statistics about the individual micro services, tell
 * _http://address:port/status_
 
 ## Measurements
+If you want to see the list of persisted measurements that are available to you, simply query:
+
+* _http://address:port/measurements_
