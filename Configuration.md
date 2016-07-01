@@ -11,7 +11,7 @@ All micro services are offering RESTful API either over <code>address:port</code
 
 * **ServerHTTPPort**=_portnumber_
 
-If you are writing a scripting support and want to orchestrate deployment yourself, you can specify the port on the command line by passing it a numeric parameter (read more in [deployment guide](https://github.com/icclab/cyclops/wiki/Deployment)).
+If you are orchestrating instantiation of individual services yourself, you can specify the port on the command line by passing it a numeric parameter (read more in [deployment guide](https://github.com/icclab/cyclops/wiki/Deployment)).
 
 ### InfluxDB
 
