@@ -10,7 +10,7 @@ Even though the <code>config/cloudstack.conf</code> file is commented, it is sti
 * **CloudStackAPIKey**=_apikey_
 * **CloudStackSecretKey**=_secretkey_
 
-You can also specify what is the first day of import by providing YYYY-MM-DD date:
+You can also specify what is the first day of import by providing _YYYY-MM-DD_ date:
 
 * **CloudStackFirstImport**=_2016-06-29_
 
