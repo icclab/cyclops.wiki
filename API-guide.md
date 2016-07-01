@@ -30,3 +30,7 @@ At any time you can request statistics about the individual micro services, tell
 If you want to see the list of persisted measurements that are available to you, simply query:
 
 * _http://address:port/measurements_
+
+In order to request a certain measurement to be displayed (with pagination support):
+
+* _http://address:port/measurement/name_
