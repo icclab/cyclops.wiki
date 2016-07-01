@@ -1,2 +1,12 @@
-If you followed the [installation](https://github.com/icclab/cyclops/wiki/Dependencies), [configuration](https://github.com/icclab/cyclops/wiki/Configuration) and [deployment](https://github.com/icclab/cyclops/wiki/Deployment) guides, you are running the latest Static rating micro service.
+## Preparation
+First make sure you've followed the [installation](https://github.com/icclab/cyclops/wiki/Dependencies) and [configuration](https://github.com/icclab/cyclops/wiki/Configuration) guides.
 
+## Specify your own rates
+You can specify different static rates for classes of your selection, as well as default rate for the rest. To do so, just open the <code>config/rate.conf</code> file and start editing defaults and adding your own rates in the following format (one per line):
+
+* **Class**=_rate_
+
+(incoming JSON messages with <code>_class</code> field, you can read more here)
+
+## Deployment
+and [deployment](https://github.com/icclab/cyclops/wiki/Deployment) 
