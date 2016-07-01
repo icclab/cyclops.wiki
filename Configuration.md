@@ -4,7 +4,7 @@ Before any configuration can take place you need to make sure all dependencies a
 ## Configuration
 For RCB Cyclops framework and its individual micro services (UDR, RC and Billing) to function properly, the following needs to be configured. If you are running the whole framework on the same machine as its dependencies, you don't need to configure anything, as defaults (localhost) will be used.
 
-In case that you are running the framework in a distributed manner, you will need to update configuration files of individual micro services to reflect your deployment. You can find these files in the <code>config</code> subdirectories. Like for example with UDR <code>core/udr/config/udr.conf</code>
+In case that you are running the framework in a distributed manner, you will need to update configuration files of individual micro services to reflect your deployment. You can find these files in the <code>config</code> subdirectories. Like for example with UDR it is <code>core/udr/config/udr.conf</code>
 
 ### Server port
 All micro services are offering RESTful API either over <code>address:port</code> directly, or by registering to the load balancer. In any case, they are listening on a port that is specified in the configuration file:
