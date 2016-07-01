@@ -3,7 +3,7 @@ Understanding what is happening with the micro services is very important and fo
 
 In order to enable logging for the whole framework you will need to run the following command
 
-* <code>bash setup_logging.sh</code>
+    bash setup_logging.sh
 
 Which will set up logging structure for UDR, RC (Rate and CDR) and Billing micro services. Log files are then stored in <code>/var/log/cyclops/</code> folder.
 
