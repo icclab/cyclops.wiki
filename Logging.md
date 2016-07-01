@@ -1,6 +1,6 @@
 Understanding what is happening with the micro services is very important and for that reason RCB Cyclops offers an advanced logging.
 
-In order to enable logging for the whole framework, first you need to run the following command:
+In order to enable logging for the whole framework, first you need to run the following command
 
 * <code>bash setup_logging.sh</code>
 
