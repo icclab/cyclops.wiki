@@ -36,7 +36,7 @@ Then all CloudStack collector logs will be stored in <code>/var/log/cyclops/clou
 Once all prerequisites are installed and collector is configured you can start using it.
 
 ### Run the JAR file
-In order to run CloudStack collector as embedded JAR just run it via:
+In order to run CloudStack collector as embedded JAR:
 
 * java -jar bin/cloudstack.jar config/cloudstack.conf
 
