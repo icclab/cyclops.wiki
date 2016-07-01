@@ -37,8 +37,12 @@ In order to request a certain measurement to be displayed (with pagination suppo
 
 All the fields and tags you have stored for a particular measurement are accessible and you can utilise them in order to query for a specific subset of data, like for example an _account_ like this:
 
-* _http://address:port/measurement/CloudStackIPUsageData?account=martin
+* _http://address:port/measurement/CloudStackIPUsageData?account=martin_
 
 You can easily combine them and slice data accordingly:
 
-* _http://address:port/measurement/CloudStackCDR?meter=VMUsage&account=martin
+* _http://address:port/measurement/CloudStackCDR?meter=VMUsage&account=martin_
+
+If you see that what you've received is just a first page of many, you can simply add another parameter:
+
+* _http://address:port/measurement/CloudStackIPUsageData?account=martin.kti&page=2_
