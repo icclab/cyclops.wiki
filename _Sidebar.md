@@ -1,10 +1,5 @@
 ### [Prerequisites](https://github.com/icclab/cyclops/wiki/Dependencies)
 
-### Collectors
-* [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack)
-* [OpenStack Events](https://github.com/icclab/cyclops/wiki/OpenStack-Events)
-* [OpenStack Ceilometer](https://github.com/icclab/cyclops/wiki/OpenStack-Ceilometer)
-
 ### Core components
 * [Configuration](https://github.com/icclab/cyclops/wiki/Configuration)
 * [Deployment](https://github.com/icclab/cyclops/wiki/Deployment)
@@ -14,6 +9,11 @@
 * [Incoming data](https://github.com/icclab/cyclops/wiki/Incoming-data-structures)
 * [Commands](https://github.com/icclab/cyclops/wiki/Executing-commands)
 * [Troubleshooting](https://github.com/icclab/cyclops/wiki/Troubleshooting)
+
+### Usage collectors
+* [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack)
+* [OpenStack Events](https://github.com/icclab/cyclops/wiki/OpenStack-Events)
+* [OpenStack Ceilometer](https://github.com/icclab/cyclops/wiki/OpenStack-Ceilometer)
 
 ### Supporting services
 * [Static rating](https://github.com/icclab/cyclops/wiki/Static-rating)
