@@ -12,10 +12,10 @@ If you are running the framework in a distributed manner, you can always set up 
 ## Structure
 All logs are stored in <code>/var/log/cyclops/</code> folder, with separate subfolders for individual micro services. Usually the structure follows this template:
 
-* **errors.log** - 
-* **trace.log** - 
+* **errors.log** - server failures
+* **trace.log** - server execution
 * **timeseries.log** - 
 * **rest.log** - 
-* **dispatch.log** - 
-* **data.log** - 
-* **commands.log** - 
+* **dispatch.log** - broadcasted and published 
+* **data.log** - ingested and consumed data
+* **commands.log** - executed commands
