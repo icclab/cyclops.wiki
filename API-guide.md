@@ -36,7 +36,7 @@ Optionally you can also specify _from_ and _to_ parameters, either both of them,
 * _http://address:port/measurement/name**?to=1467375357**_
 * _http://address:port/measurement/name**?from=1451650521&to=1467375357**_
 
-The timestamp format is a well known [Unix time](https://en.wikipedia.org/wiki/Unix_time), where the API query interface expects this time to be provided in seconds.
+The timestamp format is a well known [Unix time](https://en.wikipedia.org/wiki/Unix_time), where the API interface expects seconds.
 
 ### Slicing data
 As was already hinted in the previous example, all the queries are with the standard URL encoding, allowing for more than just one parameter to be provided. You can therefore very easily query for combination of different parameters, effectively slicing data based on provided fields/tags.
