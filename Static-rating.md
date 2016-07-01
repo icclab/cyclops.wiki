@@ -16,3 +16,4 @@ If you follow these steps you can write your own rating function (in a language 
 
 If you are developing your own usage collector, you may be interested in reading more about the class identification in the following [tutorial](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector).
 
+We will be releasing a [Rule engine](https://github.com/icclab/cyclops/wiki/Rule-engine) in the upcoming months, that will allow for generic business processes and flexible pricing strategies.
