@@ -4,9 +4,9 @@ CloudStack collector is written in Java 8 and requires connection to RabbitMQ. T
 ### Relational database
 CloudStack collector also requires an access to rational database. Even though you can deploy and use any backend database, the default database is PostgreSQL, which you can install and set up with 
 
-* <code>cd install</code>
-* <code>bash install_postgresql.sh</code>
-* <code>bash create_database.sh</code>
+    cd install
+    bash install_postgresql.sh
+    bash create_database.sh
 
 Do not forget that if you are deploying PostgreSQL on a remote server, you will need to open default port 5432 and enable remote connections via editing the following files
 
@@ -36,12 +36,12 @@ If you are running RabbitMQ and Hibernate (PostgreSQL) on the same machine as Cl
 ### Bindings
 Before starting CloudStack usage collection it is paramount to bind its exchanges to the RCB Cyclops queues. In order to do so simply run the following script and provide server's location and port RabbitMQ admin is listening on:
 
-* <code>bash install/setup_bindings.sh localhost 15672</code>
+    bash install/setup_bindings.sh localhost 15672
 
 ### Logging
 To have the logging system enabled you need to run the following:
 
-* <code>bash install/setup_logging.sh</code>
+    bash install/setup_logging.sh
   
 Then all CloudStack collector logs will be stored in <code>/var/log/cyclops/cloudstack/</code> directory.
 
@@ -51,15 +51,15 @@ Once all prerequisites are installed and collector is configured you can start u
 ### Run the JAR file
 In order to run CloudStack collector as embedded JAR:
 
-* <code>java -jar bin/cloudstack.jar config/cloudstack.conf [port]</code>
+    java -jar bin/cloudstack.jar config/cloudstack.conf [port]
 
 If you don't want to use the default port from configuration file, you can optionally specify one by adding it as parameter.
 
 ### Compile from the source code
 If you want to compile the code on your own and your environment already has Java 8 and Maven 3 present, simply execute the following commands:
 
-* <code>cd scripts</code>
-* <code>bash compile.sh</code>
+    cd scripts
+    bash compile.sh
   
 You will find the compiled JAR embedded file in the <code>bin</code> subdirectory.
 
