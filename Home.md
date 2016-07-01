@@ -17,6 +17,7 @@ The RCB Cyclops framework is a collection of UDR, RC and Billing micro services
 * Rating, Charging and Billing [workflow](https://github.com/icclab/cyclops/wiki/RCB-workflow)
 * How to [register your own](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) data structures
 * How to [write and execute](https://github.com/icclab/cyclops/wiki/Executing-commands) your own commands
+* What to do when something is [not working](https://github.com/icclab/cyclops/wiki/Troubleshooting) as advertised
 
 ### Supporting services
 * [Static rating](https://github.com/icclab/cyclops/wiki/Static-rating) - used in RC micro service as a rating function
