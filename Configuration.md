@@ -33,7 +33,7 @@ And configure individual core micro services (as well as your usage collectors) 
 
 In case that you decided to access RabbitMQ remotely, UDR, RC (Rate and CDR), as well as Billing micro services will have to know about the new location via their configuration files.
 
-On top of the regular connection settings, these specific configuration parameters are present for publishing
+On top of the regular connection settings, these specific parameters are present for publishing
 
 * **PublisherDispatchExchange**=_cyclops.name.dispatch_
 * **PublisherBroadcastExchange**=_cyclops.name.broadcast_
