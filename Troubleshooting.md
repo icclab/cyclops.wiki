@@ -4,5 +4,5 @@ If you were running on top of virtual machines or containers, you can spawn new 
 
 There are two scripts you can use if you need to get rid of RabbitMQ and InfluxDB data, effectively starting clean.
 
-* <code>bash scripts/clean_influxdb.sh</code>
-* <code>bash scripts/clean_rabbitmq.sh</code>
+    bash scripts/clean_influxdb.sh
+    bash scripts/clean_rabbitmq.sh
