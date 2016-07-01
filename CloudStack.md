@@ -2,7 +2,11 @@
 CloudStack collector is written in Java 8 and requires connection to RabbitMQ. To install these dependencies please consult the [installation page](https://github.com/icclab/cyclops/wiki/Dependencies).
 
 ### Relational database
-CloudStack collector also requires an access to rational database. Even though you can deploy and use any backend database, the default database is PostgreSQL, which you can install with `bash install/install_postgresql.sh`
+CloudStack collector also requires an access to rational database. Even though you can deploy and use any backend database, the default database is PostgreSQL, which you can install and set up with 
+
+* <code>cd install</code>
+* <code>bash install_postgresql.sh</code>
+* <code>bash create_database.sh</code>
 
 Do not forget that if you are deploying PostgreSQL on a remote server, you will need to open default port 5432 and enable remote connections via editing the following files
 
