@@ -40,6 +40,10 @@ On top of the regular connection settings, these specific configuration paramete
 * **PublisherByDefaultDispatchInsteadOfBroadcast**=_false_
 * **PublisherIncludeAlsoUnknown**=_false_
 
+If you are unsure what these parameters mean, please consult the [write your own collector](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector) guide
+
 And these for consuming:
 * **ConsumerDataQueue**=_cyclops.name.consume_
 * **ConsumerCommandsQueue**=_cyclops.name.commands_
+
+In order to understand more about how consuming queues work, please refer to [data structures](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) and [custom commands](https://github.com/icclab/cyclops/wiki/Executing-commands) guides.
