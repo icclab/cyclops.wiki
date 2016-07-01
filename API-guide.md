@@ -11,6 +11,9 @@ In order to guarantee that all API queries are performant (based on administrato
 
 If you are running autoscaler or are scaling in/out containers, effectively spawning new instances on peak loads, you can easily parallelise these queries and ask for more than just one page at the time. You will still need to collect all the data for queries you want to execute manually and traverse all the pages, in order to have a guarantee that micro services will have desired performance.
 
+## Domain perspective
+Mutated APIs encoding domain specific processes are documented in Rating-Charging-Billing [subpage](https://github.com/icclab/cyclops/wiki/RCB-workflow), where low level APIs reflecting the underlying storage subsystem are available down below.
+
 ## Measurements
 If you want to see the list of persisted measurements that are available to you, simply query:
 
