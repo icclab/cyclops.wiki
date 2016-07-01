@@ -14,35 +14,35 @@ If you are running autoscaler or are scaling in/out containers, effectively spaw
 ## Version
 To see what version of the RCB Cyclops micro service you are running, visit this endpoint:
 
-* _http://address:port/_
+* _http://address:port**/**_
 
 ## List
 In case that you need to programatically access the list of currently supported endpoints:
 
-* _http://address:port/list_
+* _http://address:port/**list**_
 
 ## Status
 At any time you can request statistics about the individual micro services, telling you how many times a certain endpoint was queried, as well as what is the running average of latency in fulfilling certain API requests. Keep in mind that by accessing this statistics they get reseted and therefore start counting from zero again. You can use this to build an overall picture about the performance characterisation of your RCB Cyclops deployment.
 
-* _http://address:port/status_
+* _http://address:port/**status**_
 
 ## Measurements
 If you want to see the list of persisted measurements that are available to you, simply query:
 
-* _http://address:port/measurements_
+* _http://address:port/**measurements**_
 
 In order to request a certain measurement to be displayed (with pagination support):
 
-* _http://address:port/measurement/name_
+* _http://address:port/measurement**/name**_
 
 All the fields and tags you have stored for a particular measurement are accessible and you can utilise them in order to query for a specific subset of data, like for example an _account_ like this:
 
-* _http://address:port/measurement/CloudStackIPUsageData?account=martin_
+* _http://address:port/measurement/CloudStackIPUsageData**?account=martin**_
 
 You can easily combine them and slice data accordingly:
 
-* _http://address:port/measurement/CloudStackCDR?meter=VMUsage&account=martin_
+* _http://address:port/measurement/CloudStackCDR?meter=VMUsage**&account=martin**_
 
 If you see that what you've received is just a first page of many, you can simply add _page_:
 
-* _http://address:port/measurement/CloudStackIPUsageData?account=martin.kti&page=2_
+* _http://address:port/measurement/CloudStackIPUsageData?account=martin**&page=2**_
