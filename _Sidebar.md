@@ -13,6 +13,7 @@
 * [RCB workflow](https://github.com/icclab/cyclops/wiki/RCB-workflow)
 * [Incoming data](https://github.com/icclab/cyclops/wiki/Incoming-data-structures)
 * [Commands](https://github.com/icclab/cyclops/wiki/Executing-commands)
+* [Troubleshooting](https://github.com/icclab/cyclops/wiki/Troubleshooting)
 
 ### Supporting services
 * [Static rating](https://github.com/icclab/cyclops/wiki/Static-rating)
