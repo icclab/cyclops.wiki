@@ -19,7 +19,7 @@ The only required and at all times mandatory field is:
 which represents an object representation and has to be always specified. This field is later reused and communicated over many different layers the overall Rating-Charging-Billing workflow, between all the utilised micro services.
 
 #### Recommended fields
-If you decide to provide also a time field, it needs to be in <code>Long<code> digital representation and not as a String text. 
+If you decide to provide also a time field, it needs to be in <code>Long</code> digital representation and not as a String text. 
 
     {  
       "_class": "ExternalUDR",
