@@ -10,7 +10,7 @@ Every single core micro service is [listening](https://github.com/icclab/cyclops
 
 ![](http://icclab.github.io/cyclops/assets/images/architecture_core_rate.png)
 
-### UDR
+### UDR micro service
 In case of UDR micro service the usage data records are being stored into InfluxDB time series database and based on developer's [preference](https://github.com/icclab/cyclops/wiki/Incoming-data-structures), published over RabbitMQ.
 
 #### Queries
@@ -21,7 +21,7 @@ If you need to process ingested data points/events and create usage records manu
 
 As the micro services can already process batches of data points, we will be releasing batch processing "flush" commands very soon.
 
-### RC
+### RC micro service
 As can be seen in the architecture picture, RC micro service consists of the following two components:
 
 #### Rating function
@@ -30,4 +30,4 @@ Once UDR publishes usage data records over RabbitMQ, it's the rating function th
 #### CDR micro service
  which continues by persisting them into time series database, as well as making them available over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
 
-### Billing
+### Billing micro service
