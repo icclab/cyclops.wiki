@@ -45,6 +45,6 @@ If you've deployed a rule engine you can simply [send a command](https://github.
 
 Where Billing micro service will ask [Rule engine](https://github.com/icclab/cyclops/wiki/Rule-engine) to prepare an account statement for the specified subject, over the specified time window and by using predefined set of rules.
 
-Created bill will be automatically stored and made available to you over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
+Created bill will be automatically stored and made available to you over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide). More domain specific and sophisticated API calls are coming very soon!
 
 ##### Without Rule engine
