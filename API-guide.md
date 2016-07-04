@@ -14,10 +14,10 @@ If you are running autoscaler or are scaling in/out containers, effectively spaw
 ## Data ingestion
 We highly recommended using RabbitMQ messaging for [data delivery](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) for all of your [own usage collectors](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector). However, we will be extending RCB Cyclops framework to also include RESTful data ingestion over HTTP, in case that your application scenario relies on it.
 
-## Command execution
+## Commands
 It is paramount that commands are properly delivered and executed, therefore we highly recommend using RabbitMQ delivery mechanism when [developing](https://github.com/icclab/cyclops/wiki/Executing-commands) and executing supported commands. However, we will be extending RCB Cyclops framework to also work with RESTful command execution over HTTP, in case that your application scenario relies on it.
 
-## Raw queries
+## Queries
 Mutated APIs encoding domain specific processes are documented in Rating-Charging-Billing [subpage](https://github.com/icclab/cyclops/wiki/RCB-workflow), where the low level APIs reflecting the underlying storage are available down below.
 
 ### Measurements
