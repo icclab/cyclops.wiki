@@ -84,4 +84,4 @@ Overall percentage discount as:
 
 As well as potential value added tax:
 
-   "vat": 20
+    "vat": 20
