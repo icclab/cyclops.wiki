@@ -18,10 +18,13 @@ The only required and at all times mandatory field is:
 
 which represents an object representation and has to be always specified. This field is later reused and communicated over many different layers the overall Rating-Charging-Billing workflow, between all the utilised micro services.
 
-#### Recommended fields
+#### Timestamp
 If you decide to provide also a time field, it needs to be in <code>Long</code> digital representation and not as a String text. What name you use is completely up to you, as you will need to let us know by implementing an [interface](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) in UDR micro service.
 
 In case that you omit this time field, a timestamp will be generated on a data frame delivery fully automatically.
+
+#### Recommended fields
+The UDR micro service is capable of persisting any JSON messages, even the ones that are ugly and nested. However, it is still a good practice to include an <code>account</code> String field, as well as <code>usage</code> Double value;
 
     {  
       "_class": "ExternalUDR",
