@@ -48,3 +48,19 @@ Where Billing micro service will ask [Rule engine](https://github.com/icclab/cyc
 Created bill will be automatically stored and made available to you over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide). More domain specific and sophisticated API calls are coming very soon!
 
 ##### Without Rule engine
+If you decide not to use a rule engine and [configure](https://github.com/icclab/cyclops/wiki/Configuration#influxdb) Billing micro service to use the same database as CDR micro service, then you will be able to generate invoices locally too.
+
+In order to do that simply [send a command](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector) to Billing micro service with the following format:
+
+    {  
+      "_class": "LocalBillRequest",
+      "subject": "martin",
+      "from": 1465047094,
+      "to": 1467639096,
+      "include":[  
+        "CloudStackIPUsageDataCDR",
+        "ExternalUDRCDR"
+      ]
+    }
+
+As opposed to a rule engine, which understand semantics of your data by utilising set of rules, here you will need to explicitly specify what should be included in your bill. Once calculation has finished, the created invoice will be stored into the database and made available to you over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
