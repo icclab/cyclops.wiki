@@ -11,9 +11,10 @@ It is highly recommended to push data to RCB Cyclops over RabbitMQ, but if it is
 ## Format
 In order to guarantee that data ingestion functions as expected, you will be asked to follow the specified JSON structure. The only required field is <code>_class</code> which represents 
 
-{  
-   "_class":"ExternalUDR",
-   "account":"martin.kti",
-   "source": "DigitalOceanCPU",
-   "usage":20
-}
+    {  
+      "_class": "ExternalUDR",
+      "time": 1467642128,
+      "account": "martin.kti",
+      "source": "DigitalOceanCPU",
+      "usage": 20
+    }
