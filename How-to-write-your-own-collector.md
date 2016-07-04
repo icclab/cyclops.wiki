@@ -9,11 +9,16 @@ So, how you decide to design your own usage collection service is totally up to 
 It is highly recommended to push data to RCB Cyclops over RabbitMQ, but if it is really necessary you can also utilise HTTP RESTful [data ingestion](https://github.com/icclab/cyclops/wiki/API-guide#data-ingestion). Your first point of contact will be UDR micro service, that will be consuming available data frames over a predetermined [queue](https://github.com/icclab/cyclops/wiki/Configuration#rabbitmq).
 
 ## Format
-In order to guarantee that data ingestion functions as expected, you will be asked to follow the specified JSON structure. The only required and at all times mandatory field is:
+In order to guarantee that data ingestion functions as expected, you will be asked to follow the specified JSON structure. 
+
+#### Compulsory field
+The only required and at all times mandatory field is:
 
     _class
 
 which represents an object representation and has to be always specified. This field is later reused and communicated over many different layers the overall Rating-Charging-Billing workflow, between all the utilised micro services.
+
+#### Recommended fields
 
     {  
       "_class": "ExternalUDR",
