@@ -6,9 +6,9 @@ Based on your underlying system, whether you are measuring CloudStack or OpenSta
 
 ## Rating, Charging and Billing
 
-![](http://icclab.github.io/cyclops/assets/images/architecture_core_rate.png)
-
 Every single core micro service is [listening](https://github.com/icclab/cyclops/wiki/Configuration#rabbitmq) on two queues, one being [data queue](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) and second designated for execution of predefined [commands](https://github.com/icclab/cyclops/wiki/Executing-commands).
+
+![](http://icclab.github.io/cyclops/assets/images/architecture_core_rate.png)
 
 ### UDR
 In case of UDR micro service, usage data records are being stored into InfluxDB time series database and based on developer's [preference](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) pushed onto RabbitMQ for further processing.
