@@ -1,1 +1,2 @@
-Coming very soon!
+## Prerequisites
+Now that you have [installed](https://github.com/icclab/cyclops/wiki/Dependencies), [configured](https://github.com/icclab/cyclops/wiki/Configuration) and [deployed](https://github.com/icclab/cyclops/wiki/Deployment) the RCB Cyclops framework, we can proceed with the Rating-Charging-Billing workflow.
