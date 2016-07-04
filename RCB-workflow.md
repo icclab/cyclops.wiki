@@ -28,7 +28,7 @@ As can be seen in the picture above, RC micro service consists of the following 
 Once UDR publishes usage data records over RabbitMQ, it's the rating function that takes care of calculating charge data records. You can either use included [Static rating] (https://github.com/icclab/cyclops/wiki/Static-rating) micro service, [Rule engine] (https://github.com/icclab/cyclops/wiki/Rule-engine) with your own pricing strategies, or write your own. 
 
 #### CDR micro service
-Rating function is also responsible for sending created charge data records into CDR micro service, which continues by persisting them into the time series database, as well as making them available over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
+Rating function is also responsible for sending created charge data records to CDR micro service, which continues by persisting them into the time series database, as well as making them available over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
 
 ### Billing micro service
 There are currently two ways how to invoke an invoice generation:
