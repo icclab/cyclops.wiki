@@ -33,12 +33,12 @@ All the fields and tags you have stored for a particular measurement are accessi
 
 * _http://address:port/measurement/CloudStackIPUsageData**?account=martin**_
 
-##### Pagination
+#### Pagination
 If you see that what you've received is just a first page of many, you can simply add _page_:
 
 * _http://address:port/measurement/CloudStackIPUsageData?account=martin**&page=2**_
 
-##### Date range
+#### Date range
 Optionally you can also specify _from_ and _to_ parameters, either both of them, or just one:
 
 * _http://address:port/measurement/name**?from=1451650521**_
@@ -47,7 +47,7 @@ Optionally you can also specify _from_ and _to_ parameters, either both of them,
 
 The timestamp format is a well known [Unix time](https://en.wikipedia.org/wiki/Unix_time), where the API interface expects seconds.
 
-##### Slicing data
+#### Slicing data
 As was already hinted in the previous example, all the queries are with the standard URL encoding, allowing for more than just one parameter to be provided. You can therefore very easily query for combination of different parameters, effectively slicing data based on provided fields/tags.
 
 * _http://address:port/measurement/name**?account=martin&meter=CPU**_
