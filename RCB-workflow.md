@@ -15,7 +15,9 @@ In case of UDR micro service the usage data records are being stored into Influx
 
 The usage data records are made available to you via RESTful API [paginated queries](https://github.com/icclab/cyclops/wiki/API-guide), where more domain specific APIs are to come.
 
-If you need to process ingested data points/events and create usage records manually, you can proceed by writing your [own commands](https://github.com/icclab/cyclops/wiki/Executing-commands). As the individual micro services can process batches of data points we will be releasing batch processing "flush" commands very soon.
+If you need to process ingested data points/events and create usage records manually, you can proceed by writing your [own commands](https://github.com/icclab/cyclops/wiki/Executing-commands). 
+
+As the micro services can already process batches of data points, we will be releasing batch processing "flush" commands very soon.
 
 ### RC
 
