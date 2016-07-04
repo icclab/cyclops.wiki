@@ -6,5 +6,6 @@ As example we could use included CloudStack and OpenStack Event collection micro
 So, how you decide to design your own usage collection service is totally up to you. 
 
 ## Communication
+It is highly recommended to push data to RCB Cyclops over RabbitMQ, but if it is really necessary you can also utilise HTTP RESTful [data ingestion](https://github.com/icclab/cyclops/wiki/API-guide#data-ingestion). Your first point of contact will be UDR micro service, that will be consuming available data frames over a predetermined [queue](https://github.com/icclab/cyclops/wiki/Configuration#rabbitmq).
 
 ## Format
