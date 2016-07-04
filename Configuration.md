@@ -35,7 +35,14 @@ And configure individual core micro services (as well as your usage collectors) 
 
 In case that you decided to access RabbitMQ remotely, UDR, RC (Rate and CDR), as well as Billing micro services will have to know about the new location via their configuration files.
 
-On top of the regular connection settings, these specific parameters are present for publishing
+On top of the regular connection settings, these specific parameters are present for consuming:
+
+* **ConsumerDataQueue**=_cyclops.name.consume_
+* **ConsumerCommandsQueue**=_cyclops.name.commands_
+
+In order to understand more about how consuming queues work, please refer to [data structures](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) and [custom commands](https://github.com/icclab/cyclops/wiki/Executing-commands) guides.
+
+And these for publishing:
 
 * **PublisherDispatchExchange**=_cyclops.name.dispatch_
 * **PublisherBroadcastExchange**=_cyclops.name.broadcast_
@@ -43,9 +50,3 @@ On top of the regular connection settings, these specific parameters are present
 * **PublisherIncludeAlsoUnknown**=_false_
 
 If you are unsure what these parameters mean, please consult the [write your own collector](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector) guide.
-
-And these for consuming:
-* **ConsumerDataQueue**=_cyclops.name.consume_
-* **ConsumerCommandsQueue**=_cyclops.name.commands_
-
-In order to understand more about how consuming queues work, please refer to [data structures](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) and [custom commands](https://github.com/icclab/cyclops/wiki/Executing-commands) guides.
