@@ -12,7 +12,7 @@ In order to guarantee that all API queries are performant (based on administrato
 If you are running autoscaler or are scaling in/out containers, effectively spawning new instances on peak loads, you can easily parallelise these queries and ask for more than just one page at the time. You will still need to collect all the data for queries you want to execute manually and traverse all the pages, in order to have a guarantee that micro services will have desired performance.
 
 ## RESTful data ingestion
-We highly recommended to use RabbitMQ messaging for [data delivery](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) for all of your [own usage collectors](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector). However, we will be extending RCB Cyclops framework to also include RESTful data ingestion over HTTP, in case that your application scenario relies on it.
+We highly recommended using RabbitMQ messaging for [data delivery](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) for all of your [own usage collectors](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector). However, we will be extending RCB Cyclops framework to also include RESTful data ingestion over HTTP, in case that your application scenario relies on it.
 
 ## RESTful command execution
 It is paramount that commands are properly delivered and executed, therefore we highly recommend using RabbitMQ delivery mechanism when [developing](https://github.com/icclab/cyclops/wiki/Executing-commands) and executing supported commands. However, we will be extending RCB Cyclops framework to also work with RESTful command execution over HTTP, in case that your application scenario relies on it.
