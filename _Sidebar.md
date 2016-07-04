@@ -14,7 +14,7 @@
 * [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack)
 * [OpenStack Events](https://github.com/icclab/cyclops/wiki/OpenStack-Events)
 * [OpenStack Ceilometer](https://github.com/icclab/cyclops/wiki/OpenStack-Ceilometer)
-* [Develop your own](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector)
+* [Write your own](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector)
 
 ### Supporting services
 * [Static rating](https://github.com/icclab/cyclops/wiki/Static-rating)
