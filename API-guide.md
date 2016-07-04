@@ -1,7 +1,7 @@
 ## Universal interface
 All the core RCB Cyclops micro services offer the same HTTP RESTful API interface. You can rely on this structure to be always present, therefore you can write your own applications or visual interfaces on top of them, where it doesn't matter whether it is UDR, CDR or Billing micro service, as they all work in the same fashion.
 
-## Pagination
+### Pagination
 In order to guarantee that all API queries are performant (based on administrator's wishes), all responses are paginated. Which means that if your query execution contains 20'000 records, but administrator specified page size limit of 5'000, you will only get a subset of data. However, you will also see the following metadata:
 
 * **displayedRecords** - number of returned records
@@ -33,12 +33,12 @@ All the fields and tags you have stored for a particular measurement are accessi
 
 * _http://address:port/measurement/CloudStackIPUsageData**?account=martin**_
 
-#### Pagination
+##### Pagination
 If you see that what you've received is just a first page of many, you can simply add _page_:
 
 * _http://address:port/measurement/CloudStackIPUsageData?account=martin**&page=2**_
 
-#### Date range
+##### Date range
 Optionally you can also specify _from_ and _to_ parameters, either both of them, or just one:
 
 * _http://address:port/measurement/name**?from=1451650521**_
@@ -47,7 +47,7 @@ Optionally you can also specify _from_ and _to_ parameters, either both of them,
 
 The timestamp format is a well known [Unix time](https://en.wikipedia.org/wiki/Unix_time), where the API interface expects seconds.
 
-#### Slicing data
+##### Slicing data
 As was already hinted in the previous example, all the queries are with the standard URL encoding, allowing for more than just one parameter to be provided. You can therefore very easily query for combination of different parameters, effectively slicing data based on provided fields/tags.
 
 * _http://address:port/measurement/name**?account=martin&meter=CPU**_
