@@ -31,3 +31,18 @@ Once UDR publishes usage data records over RabbitMQ, it's the rating function th
 Rating function is also responsible for sending created charge data records into CDR micro service, which continues by persisting them into the time series database, as well as making them available over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
 
 ### Billing micro service
+There are currently two ways how to invoke an invoice generation:
+
+##### With Rule engine
+If you've deployed a rule engine you can simply [send a command](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector) to Billing micro service with the following format:
+
+    {  
+      "_class": "GenericBillRequest",
+      "subject": "martin",
+      "from": 1465047094,
+      "to": 1467639096
+    }
+
+Where the Billing micro service will ask the Rule engine to prepare an account statement for specified subject, including all available charge records for the specified time frame. 
+
+##### Without Rule engine
