@@ -22,7 +22,7 @@ If you need to process ingested data points/events and create usage records manu
 As the micro services can already process batches of data points, we will be releasing "flush" processing commands very soon.
 
 ### RC micro service
-As can be seen in the picture aboce, RC micro service consists of the following two components:
+As can be seen in the picture above, RC micro service consists of the following two components:
 
 #### Rating function
 Once UDR publishes usage data records over RabbitMQ, it's the rating function that takes care of calculating charge data records. You can either use included [Static rating] (https://github.com/icclab/cyclops/wiki/Static-rating) micro service, [Rule engine] (https://github.com/icclab/cyclops/wiki/Rule-engine) with your own pricing strategies, or write your own. 
