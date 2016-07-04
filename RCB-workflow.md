@@ -13,7 +13,7 @@ Every single core micro service is [listening](https://github.com/icclab/cyclops
 ### UDR
 In case of UDR micro service, usage data records are being stored into InfluxDB time series database and based on developer's [preference](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) pushed onto RabbitMQ for further processing.
 
-
+The usage data records are made available to you via RESTful API [paginated queries](https://github.com/icclab/cyclops/wiki/API-guide) and more domain specific APIs, as well as batch processing "flush" commands are to come.
 
 ### RC
 
