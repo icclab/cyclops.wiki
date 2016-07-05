@@ -60,4 +60,4 @@ It is highly recommended to push data in batches, where number of included data 
     }]
 
 #### Event processing
-Imagine you want to push events into UDR micro service and then process it with a command. As long as your JSONs include <code>_class</code> field, everything will be persisted and made available accordingly. Then if you want to have different than default behaviour, simply register your [data structure](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) and potentially implement command that will [process](https://github.com/icclab/cyclops/wiki/Executing-commands) those events for you.
+Imagine you want to push events into UDR micro service and then process it with a command. As long as your JSON messages include <code>_class</code> field, everything will be persisted and made available automatically. Then if you want to have different than default behaviour, simply register your [data structure](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) and potentially implement command that will [process](https://github.com/icclab/cyclops/wiki/Executing-commands) those events for you.
