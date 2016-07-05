@@ -38,6 +38,8 @@ An example for ExternalUDR class, which corresponds to the following JSON messag
       "usage": 20
     }
 
+Here we are specifying that class in question is <code>ExternalUDR</code>, numeric time field is <code>time</code> in <code>TimeUnit.SECONDS</code>, and we want to have <code>account</code> stored as tag (everything else as fields). Also, our preference is to publish this UDR to the next step by broadcasting it over RabbitMQ exchange. 
+
     import ch.icclab.cyclops.consume.data.DataMapping;
     import java.util.ArrayList;
     import java.util.List;
