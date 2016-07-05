@@ -17,7 +17,7 @@ Return <code>String</code> name of the JSON field that holds <code>Long</code> t
 Return <code>TimeUnit</code> of the respective timestamp field, or <code>null</code> if you want to have default behaviour (seconds).
 
 #### getTagNames
-Return <code>List<String></code> including tag names of your JSON message, or <code>null</code> if everything should be persisted as fields. To understand the difference between tags and fields, please read the [following article](https://blog.zhaw.ch/icclab/influxdb-design-guidelines-to-avoid-performance-issues/).
+Return <code>List\<String\></code> including tag names of your JSON message, or <code>null</code> if everything should be persisted as fields. To understand the difference between tags and fields, please read the [following article](https://blog.zhaw.ch/icclab/influxdb-design-guidelines-to-avoid-performance-issues/).
 
 #### shouldPublish
 
