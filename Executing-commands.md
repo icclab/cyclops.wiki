@@ -61,7 +61,7 @@ If you decide to persist data sets programatically, start with database creation
 
 * <code>createDatabases(String ... names);</code>
 
-#### Persisting data sets
+##### Persisting data sets
 There are two ways how to persist data points into underlying database, either point by point
 
 * <code>persistSinglePoint(Point.Builder builder);</code>
@@ -77,7 +77,7 @@ where adding points looks like this
 Make sure tags and fields are never <code>null</code>.
 
 #### RabbitMQ
-In order to send messages to micro service's exchanges programatically, you have two methods available
+In order to send messages to micro service's exchanges programatically use <code>Messenger</code> class, where you have these two methods available
 
 * <code>broadcast(Object content);</code>
 * <code>publish(Object content, String routing);</code>
