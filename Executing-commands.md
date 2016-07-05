@@ -19,7 +19,7 @@ Now you can start developing your command and if you need to pass some arguments
 We will be providing couple of tools for you, one of which is standardised interface for time series data operations.
 
 ##### QueryBuilder
-If you want to query InfluxDB you will need to create a query builder first with a measurement <code>name</code>
+In order to access time series data you will need to create a query builder with a measurement's <code>name</code>
 
     QueryBuilder query = new QueryBuilder(name);
 
