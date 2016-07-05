@@ -11,13 +11,13 @@ First, navigate to
 and create a new class that implements <code>DataMapping</code> interface. The name of the class needs to correspond to the <code>_class</code> field of your JSON messages.
 
 #### getTimeField
-Return _String_ name of the JSON field that holds _Long_ timestamp, or <code>null</code> if you want to have timestamp generated for you automatically.
+Return <code>String</code> name of the JSON field that holds <code>Long</code> timestamp, or <code>null</code> if you want to have timestamp generated for you automatically.
 
 #### getTimeUnit
-Return _TimeUnit_ of the respective timestamp field, or <code>null</code> if you want to have default behaviour (seconds).
+Return <code>TimeUnit</code> of the respective timestamp field, or <code>null</code> if you want to have default behaviour (seconds).
 
 #### getTagNames
-Return _List<String>_ including tag names of your JSON message, or <code>null</code> if everything should be persisted as fields. To understand the difference between tags and fields, please read the [following article](https://blog.zhaw.ch/icclab/influxdb-design-guidelines-to-avoid-performance-issues/).
+Return <code>List<String></code> including tag names of your JSON message, or <code>null</code> if everything should be persisted as fields. To understand the difference between tags and fields, please read the [following article](https://blog.zhaw.ch/icclab/influxdb-design-guidelines-to-avoid-performance-issues/).
 
 #### shouldPublish
 
