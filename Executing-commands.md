@@ -87,5 +87,9 @@ Where the first one is connected to <code>fanout</code> and the second one to <c
 ## Example
 A command that looks into database based on provided parameters and forwards the response to micro service's broadcast exchange and reacts to JSON message on [commands queue] (https://github.com/icclab/cyclops/wiki/Configuration#rabbitmq)
 
-would be placed in <code>consume/command/model/</code> and would look like:
+    {  
+      "_class": "BroadcastUsersData",
+      "account": "martin"
+    }
 
+would be placed in <code>consume/command/model/</code> and would look like
