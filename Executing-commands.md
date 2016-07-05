@@ -94,3 +94,22 @@ A command that looks into database based on provided parameters and forwards the
     }
 
 would be placed in <code>consume/command/model/</code> and would look like
+
+    import ch.icclab.cyclops.consume.command.Command;
+    import ch.icclab.cyclops.publish.Messenger;
+    import ch.icclab.cyclops.timeseries.InfluxDBClient;
+    import ch.icclab.cyclops.timeseries.QueryBuilder;
+    import java.util.List;
+    import java.util.Map;
+
+    public class BroadcastUsersData extends Command{
+        private String measurement;
+        private String account;
+
+        @Override
+        protected void execute() {
+            QueryBuilder query = new QueryBuilder(measurement).where("account", account);
+            List<Map> list = InfluxDBClient.getInstance().executeQuery(query);
+            Messenger.getInstance().broadcast(list);
+        }
+    }
