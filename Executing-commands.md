@@ -64,15 +64,15 @@ If you decide to persist data sets programatically, start with database creation
 #### Persisting data sets
 There are two ways how to persist data points into underlying database, either point by point
 
-* persistSinglePoint(Point.Builder builder);
+* <code>persistSinglePoint(Point.Builder builder);</code>
 
 or by using batch processing
 
-* persistContainer(BatchPointsContainer container);
+* <code>persistContainer(BatchPointsContainer container);</code>
 
 where adding points looks like this
 
-* addPoint(Point.Builder builder);
+* <code>addPoint(Point.Builder builder);</code>
 
 
 
