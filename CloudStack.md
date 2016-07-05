@@ -75,3 +75,6 @@ Even though everything happens automatically and you will receive new usage reco
 * _http://location:port/scheduler/restart_ - reschedule updates
 * _http://location:port/scheduler/stop_ - stop usage collection
 * _http://location:port/scheduler/start_ - start usage collection
+
+## Example scenario
+If you want to know more about Rating-Charging-Billing for CloudStack, as well as see what is happening behind the scenes, refer to this [guide](https://github.com/icclab/cyclops/wiki/CloudStack-scenario).
