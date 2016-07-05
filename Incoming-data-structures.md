@@ -28,6 +28,15 @@ A rule of thumb is that if you are working with UDR records and want to have str
 Based on your preference in the previous method, you can select whether you want to have messages published over micro service's broadcast exchange (if returning <code>false</code>), or sent out using a routing key (class name) to its dispatch exchange (for <code>true</code>).
 
 ## Example
+An example for ExternalUDR class, which corresponds to the following JSON message:
+
+    {  
+      "_class": "ExternalUDR",
+      "time": 1467642128,
+      "account": "martin",
+      "source": "DigitalOceanCPU",
+      "usage": 20
+    }
 
     import ch.icclab.cyclops.consume.data.DataMapping;
     import java.util.ArrayList;
