@@ -25,3 +25,6 @@ The RCB Cyclops framework is a collection of UDR, RC and Billing micro services
 * [Autoscaler](https://github.com/icclab/cyclops/wiki/Autoscaler) - autonomously scaling in and out
 * [Dashboard](https://github.com/icclab/cyclops/wiki/Dashboard) - visualisation and forecasting
 * [Load balancer](https://github.com/icclab/cyclops/wiki/Load-balancer) - forwarding requests to micro services
+
+### Example scenarios
+* [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack-scenario)
