@@ -31,7 +31,7 @@ The UDR micro service is capable of persisting any JSON messages, even nested on
 Whether you decide to call them this way is up to you, but we highly recommend it in case that you will be utilising the Static rating micro service as rating function, and a LocalBillRequest as account settlement command, as both of them are configured to use _account_ and _usage_ fields by default.
 
 #### Example
-Here you can see an example
+Here you can see an example of DigitalOcean CPU usage
     
     {  
       "_class": "ExternalUDR",
@@ -42,5 +42,21 @@ Here you can see an example
     }
 
 #### Batch ingestion
+It is highly recommended to push data in batches, where number of included data points is completely up to you. You don't have to configure anything, all the micro services are capable of batch processing. Do not forget that if you are running multiple micro service instances, every JSON array is only processed by one of the instances, effectively enabling you to split the load, let's say of 20'000 records in 5 batches of 4'000, where 5 UDR services would consume those records in parallel.
+
+    [{  
+      "_class": "ExternalUDR",
+      "time": 1467642128,
+      "account": "martin",
+      "source": "DigitalOceanCPU",
+      "usage": 20
+    },
+    {  
+      "_class": "ExternalUDR",
+      "time": 1467642129,
+      "account": "martin",
+      "source": "DigitalOceanRAM",
+      "usage": 512
+    }]
 
 #### Event processing
