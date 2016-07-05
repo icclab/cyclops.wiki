@@ -20,7 +20,11 @@ Return <code>TimeUnit</code> of the respective timestamp field, or <code>null</c
 Return <code>List\<String\></code> including tag names of your JSON message, or <code>null</code> if everything should be persisted as fields. To understand the difference between tags and fields, please read the [following article](https://blog.zhaw.ch/icclab/influxdb-design-guidelines-to-avoid-performance-issues/).
 
 #### shouldPublish
+Return <code>true</code> if your preference is to automatically publish incoming data frames to micro service's exchange, once they have been successfully persisted in time series database. This is useful for cases of stream processing, like UDR micro service automatically pushing data to RC micro service for further processing.
+
+A rule of thumb is that if you are working with UDR records and want to have stream processing enabled, let this method return <code>true</code>. If you need to process incoming events first and are developing a [custom command](https://github.com/icclab/cyclops/wiki/Executing-commands), or will be using "flush" commands for batch processing, then return <code>false</code>.
 
 #### doNotBroadcastButRoute
+Based on your preference in the previous method, you can select whether you want to have messages published over micro service's broadcast exchange (if returning <code>false</code>), or sent out using a routing key (class name) to its dispatch exchange (for <code>true</code>).
 
 ## Example
