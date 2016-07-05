@@ -74,4 +74,6 @@ where adding points looks like this
 
 * <code>addPoint(Point.Builder builder);</code>
 
+Make sure tags and fields are never <code>null</code>.
+
 #### RabbitMQ
