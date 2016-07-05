@@ -18,7 +18,7 @@ In order to guarantee that data ingestion functions as expected, you will be ask
 * plus any other fields you decide to include
 
 #### Compulsory field
-The only required and at all times mandatory field is <code>_class</code>, which represents an object representation and has to be always specified. This field is later reused and communicated over many different layers the overall Rating-Charging-Billing workflow, between all the utilised micro services.
+The only required and at all times mandatory field is <code>_class</code>, which represents an object representation and has to be always specified. This field is later reused and communicated over many different layers the overall Rating-Charging-Billing workflow between all utilised micro services.
 
 #### Timestamp
 If you decide to provide also a time field, it needs to be in _Long_ digital representation and not as a _String_ text. What name you use is completely up to you, as you will need to let us know by implementing an [interface](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) in UDR micro service.
