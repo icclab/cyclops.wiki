@@ -39,7 +39,7 @@ Because a builder pattern is utilised, you can continue and add another statemen
 * limit(Integer lmt);
 * offset(Integer off);
 
-By default you don't have to specify a <code>select *</code>
+It is not necessary to specify <code>select(*)</code> as all fields are returned by default, only use <code>select</code> method to slice data, where the same applies to default <code>orderAsc</code>.
 
 ##### Executing and parsing
 
