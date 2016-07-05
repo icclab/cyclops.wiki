@@ -68,7 +68,8 @@ As opposed to a rule engine, which understand semantics of your data by utilisin
 Optionally you can also include SLA violations by specifying what percentage should be subtracted:
 
     "sla":{  
-        "CloudStackIPUsageDataCDR": 20
+        "CloudStackIPUsageDataCDR": 20,
+        "ExternalUDRCDR": 5
     }
 
 Any coupons you have issued to your customers (in amount, not percentage) can be encoded in a bill request as:
