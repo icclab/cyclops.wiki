@@ -34,30 +34,32 @@ Whether you decide to call them this way is up to you, but we highly recommend i
 Here you can see an example of DigitalOcean CPU usage
     
     {  
-      "_class": "ExternalUDR",
-      "time": 1467642128,
-      "account": "martin",
-      "source": "DigitalOceanCPU",
-      "usage": 20
+        "_class": "ExternalUDR",
+        "time": 1467642128,
+        "account": "martin",
+        "source": "DigitalOceanCPU",
+        "usage": 20
     }
 
 #### Batch ingestion
 It is highly recommended to push data in batches, where number of included data points is completely up to you. You don't have to configure anything, all the micro services are capable of batch processing. Do not forget that if you are running multiple micro service instances, every JSON array is only processed by one of the instances, effectively enabling you to split the load, let's say of 20'000 records in 5 batches of 4'000, where 5 UDR services would consume those records in parallel.
 
-    [{  
-      "_class": "ExternalUDR",
-      "time": 1467642128,
-      "account": "martin",
-      "source": "DigitalOceanCPU",
-      "usage": 20
-    },
-    {  
-      "_class": "ExternalUDR",
-      "time": 1467642129,
-      "account": "martin",
-      "source": "DigitalOceanRAM",
-      "usage": 512
-    }]
+    [
+        {  
+            "_class": "ExternalUDR",
+            "time": 1467642128,
+            "account": "martin",
+            "source": "DigitalOceanCPU",
+            "usage": 20
+        },
+        {  
+            "_class": "ExternalUDR",
+            "time": 1467642129,
+            "account": "martin",
+            "source": "DigitalOceanRAM",
+            "usage": 512
+        }
+    ]
 
 #### Event processing
 Imagine you want to push events into UDR micro service and then process it with a command. As long as your JSON messages have <code>_class</code> field, everything will be persisted and made available automatically. Then if you want to have different than default behaviour, simply register your [data structure](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) and potentially implement command that will [process](https://github.com/icclab/cyclops/wiki/Executing-commands) those events for you.
