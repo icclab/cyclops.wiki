@@ -89,6 +89,7 @@ A command that looks into database based on provided parameters and forwards the
 
     {  
       "_class": "BroadcastUsersData",
+      "measurement": "CloudStackIPUsageData",
       "account": "martin"
     }
 
