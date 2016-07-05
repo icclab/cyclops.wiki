@@ -65,7 +65,7 @@ In order to do that simply [send a command](https://github.com/icclab/cyclops/wi
 
 As opposed to a rule engine, which understand semantics of your data by utilising set of rules, here you will need to explicitly specify what should be included in your bill. Once calculation has finished, the created invoice will be stored into the database and made available to you over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
 
-Optionally you can also include SLA violations by specifying what percentage should be subtracted:
+Optionally you can also include SLA violations by specifying what percentage should be used:
 
     "sla":{  
         "CloudStackIPUsageDataCDR": 20,
