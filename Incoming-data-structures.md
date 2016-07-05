@@ -8,4 +8,4 @@ First, navigate to
 
     core/udr/src/main/java/ch/icclab/cyclops/consume/data/model
 
-and 
+and create a new class that implements <code>ch.icclab.cyclops.consume.data.DataMapping</code> interface. 
