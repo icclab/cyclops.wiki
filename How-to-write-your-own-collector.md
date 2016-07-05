@@ -30,10 +30,6 @@ Whether you decide to call them this way is up to you, but we highly recommend i
 
 #### Example
 Here you can see an example, where:
-
-* mandatory <code>_class</code>
-* optional <code>time</code>
-
     
     {  
       "_class": "ExternalUDR",
