@@ -37,10 +37,10 @@ There are currently two ways how to invoke an invoice generation:
 If you've deployed a rule engine you can simply [send a command](https://github.com/icclab/cyclops/wiki/Executing-commands) to Billing micro service with the following format:
 
     {  
-      "_class": "GenericBillRequest",
-      "subject": "martin",
-      "from": 1465047094,
-      "to": 1467639096
+        "_class": "GenericBillRequest",
+        "subject": "martin",
+        "from": 1465047094,
+        "to": 1467639096
     }
 
 Where Billing micro service will ask [Rule engine](https://github.com/icclab/cyclops/wiki/Rule-engine) to prepare an account statement for the specified subject, over the specified time window and by using predefined set of rules.
@@ -53,14 +53,14 @@ If you decide not to use a rule engine and [configure](https://github.com/icclab
 In order to do that simply [send a command](https://github.com/icclab/cyclops/wiki/Executing-commands) to Billing micro service with the following format:
 
     {  
-      "_class": "LocalBillRequest",
-      "subject": "martin",
-      "from": 1465047094,
-      "to": 1467639096,
-      "include":[  
-        "CloudStackIPUsageDataCDR",
-        "ExternalUDRCDR"
-      ]
+        "_class": "LocalBillRequest",
+        "subject": "martin",
+        "from": 1465047094,
+        "to": 1467639096,
+        "include":[  
+            "CloudStackIPUsageDataCDR",
+            "ExternalUDRCDR"
+        ]
     }
 
 As opposed to a rule engine, which understand semantics of your data by utilising set of rules, here you will need to explicitly specify what should be included in your bill. Once calculation has finished, the created invoice will be stored into the database and made available to you over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
@@ -68,14 +68,14 @@ As opposed to a rule engine, which understand semantics of your data by utilisin
 Optionally you can also include SLA violations by specifying what percentage should be subtracted:
 
     "sla":{  
-      "CloudStackIPUsageDataCDR":20
+        "CloudStackIPUsageDataCDR": 20
     }
 
 Any coupons you have issued to your customers (in amount, not percentage) can be encoded in a bill request as:
 
     "coupons":{  
-      "CloudStackIPUsageDataCDR":100,
-      "ExternalUDRCDR":10
+        "CloudStackIPUsageDataCDR": 100,
+        "ExternalUDRCDR": 10
     }
 
 Overall percentage discount as:
