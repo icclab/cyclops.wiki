@@ -56,4 +56,24 @@ The next logical step is to execute prepared query and parse its result. Here yo
     List<Map> maps = client.executeQuery(builder);
     List<Own> own = client.executeQueryAndMapItToClass(builder, Own.class);
 
+##### Creating databases
+If you decide to persist data sets programatically, start with database creation
+
+* createDatabases(String ... names);
+
+#### Persisting data sets
+There are two ways how to persist data points into underlying database, either point by point
+
+* persistSinglePoint(Point.Builder builder);
+
+or by using batch processing
+
+* persistContainer(BatchPointsContainer container);
+
+where adding points looks like this
+
+* addPoint(Point.Builder builder);
+
+
+
 #### RabbitMQ
