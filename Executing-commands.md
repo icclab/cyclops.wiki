@@ -23,7 +23,23 @@ To access time series data you will need to create a query builder with measurem
 
     QueryBuilder query = new QueryBuilder(name);
 
+Because a builder pattern is utilised, you can continue and add another statements:
 
+* select(String field);
+* select(String ... fields);
+* count(String field);
+* where(String key, Object value);
+* where(String key, String delimiter, Object value);
+* and(String key, Object value);
+* and(String key, String delimiter, Object value);
+* timeFrom(Long time, TimeUnit unit);
+* timeTo(Long time, TimeUnit unit);
+* groupBy(String key);
+* orderDesc();
+* limit(Integer lmt);
+* offset(Integer off);
+
+By default you don't have to specify a <code>select *</code>
 
 ##### Executing and parsing
 
