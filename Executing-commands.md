@@ -25,19 +25,19 @@ To access time series data you will need to create a query builder with measurem
 
 Because a builder pattern is utilised, you can continue and add another statements:
 
-* select(String field);
-* select(String ... fields);
-* count(String field);
-* where(String key, Object value);
-* where(String key, String delimiter, Object value);
-* and(String key, Object value);
-* and(String key, String delimiter, Object value);
-* timeFrom(Long time, TimeUnit unit);
-* timeTo(Long time, TimeUnit unit);
-* groupBy(String key);
-* orderDesc();
-* limit(Integer lmt);
-* offset(Integer off);
+* <code>select(String field);</code>
+* <code>select(String ... fields);</code>
+* <code>count(String field);</code>
+* <code>where(String key, Object value);</code>
+* <code>where(String key, String delimiter, Object value);</code>
+* <code>and(String key, Object value);</code>
+* <code>and(String key, String delimiter, Object value);</code>
+* <code>timeFrom(Long time, TimeUnit unit);</code>
+* <code>timeTo(Long time, TimeUnit unit);</code>
+* <code>groupBy(String key);</code>
+* <code>orderDesc();</code>
+* <code>limit(Integer lmt);</code>
+* <code>offset(Integer off);</code>
 
 It is not necessary to specify <code>select(*)</code> as all fields are returned by default, only use <code>select</code> method to slice data, where the same applies to default ascending order.
 
@@ -59,7 +59,7 @@ The next logical step is to execute prepared query and parse its result. Here yo
 ##### Creating databases
 If you decide to persist data sets programatically, start with database creation
 
-* createDatabases(String ... names);
+* <code>createDatabases(String ... names);</code>
 
 #### Persisting data sets
 There are two ways how to persist data points into underlying database, either point by point
@@ -73,7 +73,5 @@ or by using batch processing
 where adding points looks like this
 
 * <code>addPoint(Point.Builder builder);</code>
-
-
 
 #### RabbitMQ
