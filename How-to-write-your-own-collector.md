@@ -33,8 +33,6 @@ Here you can see an example, where:
 
 * mandatory <code>_class</code>
 * optional <code>time</code>
-* recommended <code>account</code>
-* recommended <code>usage</code>
 
     
     {  
