@@ -82,4 +82,4 @@ In order to send messages to micro service's exchanges programatically use <code
 * <code>broadcast(Object content);</code>
 * <code>publish(Object content, String routing);</code>
 
-Where the first one is connected to <code>fanout</code> exchange and the second one to <code>direct</code> exchange. When passing object as argument, do it in a raw format and don't transform it to JSON as that will be done automatically for you.
+Where the first one is connected to <code>fanout</code> and the second one to <code>direct</code> exchange. When passing object as argument, do it in a raw format and don't transform it to JSON as that will be done automatically for you.
