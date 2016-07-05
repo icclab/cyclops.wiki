@@ -28,3 +28,37 @@ A rule of thumb is that if you are working with UDR records and want to have str
 Based on your preference in the previous method, you can select whether you want to have messages published over micro service's broadcast exchange (if returning <code>false</code>), or sent out using a routing key (class name) to its dispatch exchange (for <code>true</code>).
 
 ## Example
+
+    import ch.icclab.cyclops.consume.data.DataMapping;
+    import java.util.ArrayList;
+    import java.util.List;
+    import java.util.concurrent.TimeUnit;
+    
+    public class ExternalUDR implements DataMapping {
+        @Override
+        public String getTimeField() {
+            return "time";
+        }
+    
+        @Override
+        public TimeUnit getTimeUnit() {
+            return TimeUnit.SECONDS;
+        }
+    
+        @Override
+        public List<String> getTagNames() {
+            List<String> list = new ArrayList<>();
+            list.add("account");
+            return list;
+        }
+    
+        @Override
+        public Boolean shouldPublish() {
+            return true;
+        }
+    
+        @Override
+        public Boolean doNotBroadcastButRoute() {
+            return false;
+        }
+    }
