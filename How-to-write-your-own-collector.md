@@ -24,20 +24,28 @@ If you decide to provide also a time field, it needs to be in _Long_ digital rep
 In case that you omit this time field, a timestamp will be generated on a data frame delivery fully automatically.
 
 #### Recommended fields
-The UDR micro service is capable of persisting any JSON messages, even the ones that are ugly and nested. However, it is still a good practice to include an <code>account</code> _String_ field, as well as <code>usage</code> _Double_ value.
+The UDR micro service is capable of persisting any JSON messages, even nested ones. However, it is still a good practice to include an <code>account</code> _String_ field, as well as <code>usage</code> _Double_ value.
 
 Whether you decide to call them this way is up to you, but we highly recommend it in case that you will be utilising the Static rating micro service as rating function, and a LocalBillRequest as account settlement command, as both of them are configured to use _account_ and _usage_ fields by default.
 
 #### Example
-Here you can see an example, where:
+Here you can see an example
     
     {  
       "_class": "ExternalUDR",
       "time": 1467642128,
-      "account": "martin.kti",
+      "account": "martin",
       "source": "DigitalOceanCPU",
       "usage": 20
     }
+
+Where we provided:
+
+* mandatory <code>_class</code> field
+* optional <code>time</code> field
+* recommended <code>account</code> field
+* recommended <code>usage</code> field
+* plus any other fields you decide to include
 
 #### Batch ingestion
 
