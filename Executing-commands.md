@@ -83,3 +83,9 @@ In order to send messages to micro service's exchanges programatically use <code
 * <code>publish(Object content, String routing);</code>
 
 Where the first one is connected to <code>fanout</code> and the second one to <code>direct</code> exchange. When passing object as argument, do it in a raw format and don't transform it to JSON as that will be done automatically for you.
+
+## Example
+A command that looks into database based on provided parameters and forwards the response to micro service's broadcast exchange and reacts to JSON message on [commands queue] (https://github.com/icclab/cyclops/wiki/Configuration#rabbitmq) in format
+
+would be placed in <code>consume/command/model/</code> and would look like:
+
