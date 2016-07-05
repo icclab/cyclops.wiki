@@ -39,7 +39,12 @@ Because a builder pattern is utilised, you can continue and add another statemen
 * limit(Integer lmt);
 * offset(Integer off);
 
-It is not necessary to specify <code>select(*)</code> as all fields are returned by default, only use <code>select</code> method to slice data, where the same applies to default <code>orderAsc</code>.
+It is not necessary to specify <code>select(*)</code> as all fields are returned by default, only use <code>select</code> method to slice data, where the same applies to default ascending order.
+
+This is just one of the possible examples:
+
+    QueryBuilder query = new QueryBuilder("CloudStackIPUsageData").where("account", "martin");
+    query.timeFrom(1451650521, TimeUnit.SECONDS).timeTo(1467375357, TimeUnit.SECONDS);
 
 ##### Executing and parsing
 
