@@ -13,3 +13,4 @@ If you decide to implement your own command, first select which micro service sh
 
     /core/udr/src/main/java/ch/icclab/cyclops/consume/command/model/
 
+Now you can start developing your command and if you need to pass some arguments, simply register them in the Java class the same way as you would do it in a POJO class, where those object variables will be filled based on their corresponding JSON fields, or left as null/default primitives.
