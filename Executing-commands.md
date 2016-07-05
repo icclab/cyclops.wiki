@@ -44,7 +44,7 @@ It is not necessary to specify <code>select(*)</code> as all fields are returned
 This is just one of the possible examples:
 
     QueryBuilder query = new QueryBuilder("CloudStackIPUsageData");
-    query.timeFrom(1451650521, TimeUnit.SECONDS)
+    query.timeFrom(1451650521, TimeUnit.SECONDS);
     query.timeTo(1467375357, TimeUnit.SECONDS);
     query.where("account", "martin");
     query.and("usage", ">", 15);
