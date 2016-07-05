@@ -8,9 +8,10 @@ First, navigate to
 
     core/udr/src/main/java/ch/icclab/cyclops/consume/data/model
 
-and create a new class that implements <code>DataMapping</code> interface.
+and create a new class that implements <code>DataMapping</code> interface. The name of the class corresponds with <code>_class</code> mandatory JSON field.
 
 #### getTimeField
+Specify which field in your JSON
 
 #### getTimeUnit
 
@@ -19,3 +20,5 @@ and create a new class that implements <code>DataMapping</code> interface.
 #### shouldPublish
 
 #### doNotBroadcastButRoute
+
+## Example
