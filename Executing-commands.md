@@ -53,7 +53,7 @@ This is just one of the possible examples:
 The next logical step is to execute prepared query and parse its result. Here you have two options how to proceed, either getting back <code>List\<Map\></code> or <code>List\<YourClass\></code>:
 
     InfluxDBClient client = InfluxDBClient.getInstance();
-    List<Map> listOfMaps = client.executeQuery(queryBuilder);
-    List<YourClass> listOfYourClass = client.executeQueryAndMapItToClass(queryBuilder, YourClass.class);
+    List<Map> maps = client.executeQuery(builder);
+    List<Own> own = client.executeQueryAndMapItToClass(builder, Own.class);
 
 #### RabbitMQ
