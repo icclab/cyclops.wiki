@@ -31,11 +31,11 @@ Based on your preference in the previous method, you can select whether you want
 An example for ExternalUDR class, which corresponds to the following JSON message:
 
     {  
-      "_class": "ExternalUDR",
-      "time": 1467642128,
-      "account": "martin",
-      "source": "DigitalOceanCPU",
-      "usage": 20
+        "_class": "ExternalUDR",
+        "time": 1467642128,
+        "account": "martin",
+        "source": "DigitalOceanCPU",
+        "usage": 20
     }
 
 Here we are specifying that class in question is <code>ExternalUDR</code>, numeric time field is <code>time</code> in <code>TimeUnit.SECONDS</code>, and we want to have <code>account</code> stored as tag (everything else as fields). Also, our preference is to publish this UDR to the next step by broadcasting it over RabbitMQ exchange. 
