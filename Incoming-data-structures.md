@@ -1,1 +1,2 @@
-Coming very soon!
+## Usage collector
+Registering your own data structures for data ingestion goes hand in hand with [write your own collector](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector) guide.
