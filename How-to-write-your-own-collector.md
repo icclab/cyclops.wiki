@@ -29,7 +29,12 @@ The UDR micro service is capable of persisting any JSON messages, even the ones 
 Whether you decide to call them this way is up to you, but we highly recommend it in case that you will be utilising the Static rating micro service as rating function, and a LocalBillRequest as account settlement command, as both of them are configured to use _account_ and _usage_ fields by default.
 
 #### Example
-Here you can see an example, where <code>_class</code> field is mandatory, <code>time</code> optional, <code>account</code> and <code>usage</code> are highly recommended.
+Here you can see an example, where:
+
+* mandatory <code>_class</code>
+* optional <code>time</code>
+* recommended <code>account</code>
+* recommended <code>usage</code>
 
     {  
       "_class": "ExternalUDR",
@@ -38,3 +43,7 @@ Here you can see an example, where <code>_class</code> field is mandatory, <code
       "source": "DigitalOceanCPU",
       "usage": 20
     }
+
+#### Batch ingestion
+
+#### Event processing
