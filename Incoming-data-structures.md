@@ -71,3 +71,8 @@ An example for ExternalUDR class, which corresponds to the following JSON messag
             return false;
         }
     }
+
+## Next steps
+After this point you will need to recompile selected micro service and redeploy everything, to do so read the [following guide](https://github.com/icclab/cyclops/wiki/Deployment#compile-from-source).
+
+If the compilation fails, or your mapping doesn't work, make sure you are implementing mentioned interface, class name corresponds to <code>_class</code> field and Java class is located as instructed above.
