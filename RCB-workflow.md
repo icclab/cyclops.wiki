@@ -34,7 +34,7 @@ Rating function is also responsible for sending created charge data records to C
 There are currently two ways how to invoke an invoice generation:
 
 ##### With Rule engine
-If you've deployed a rule engine you can simply [send a command](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector) to Billing micro service with the following format:
+If you've deployed a rule engine you can simply [send a command](https://github.com/icclab/cyclops/wiki/Executing-commands) to Billing micro service with the following format:
 
     {  
       "_class": "GenericBillRequest",
@@ -50,7 +50,7 @@ Created bill will be automatically stored and made available to you over RESTful
 ##### Without Rule engine
 If you decide not to use a rule engine and [configure](https://github.com/icclab/cyclops/wiki/Configuration#influxdb) Billing micro service to use the same database as CDR micro service, then you will be able to generate invoices locally too.
 
-In order to do that simply [send a command](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector) to Billing micro service with the following format:
+In order to do that simply [send a command](https://github.com/icclab/cyclops/wiki/Executing-commands) to Billing micro service with the following format:
 
     {  
       "_class": "LocalBillRequest",
