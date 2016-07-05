@@ -10,12 +10,12 @@ First, navigate to
 
 and create a new class that implements <code>DataMapping</code> interface.
 
-### getTimeField
+#### getTimeField
 
-### getTimeUnit
+#### getTimeUnit
 
-### getTagNames
+#### getTagNames
 
-### shouldPublish
+#### shouldPublish
 
-### doNotBroadcastButRoute
+#### doNotBroadcastButRoute
