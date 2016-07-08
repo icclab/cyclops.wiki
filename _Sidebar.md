@@ -25,3 +25,4 @@
 
 ### Example scenarios
 * [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack-scenario)
+* [Ceilometer](https://github.com/icclab/cyclops/wiki/CloudStack-scenario)
