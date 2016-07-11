@@ -28,3 +28,4 @@ The RCB Cyclops framework is a collection of UDR, RC and Billing micro services
 
 ### Example scenarios
 * [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack-scenario)
+* [Ceilometer](https://github.com/icclab/cyclops/wiki/Ceilometer-scenario)
