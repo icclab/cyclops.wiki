@@ -84,7 +84,7 @@ In order to send messages to micro service's exchanges programatically use <code
 
 Where the first one is connected to <code>fanout</code> and the second one to <code>direct</code> exchange. When passing object as argument, do it in a raw format and don't transform it to JSON as that will be done automatically for you.
 
-However, if you are executing commands over [RESTful API](https://github.com/icclab/cyclops/wiki/API-guide) and not by using asynchronous RabbitMQ, you will also have an option to return JSON representation of specified object:
+However, if you are executing commands over [RESTful API](https://github.com/icclab/cyclops/wiki/API-guide#commands) and not by using asynchronous RabbitMQ, you will also have an option to return JSON representation of specified object:
 
 * <code>restful(Object content);</code>
 
