@@ -19,6 +19,9 @@ Return <code>TimeUnit</code> of the respective timestamp field, or <code>null</c
 #### getTagNames
 Return <code>List\<String\></code> including tag names of your JSON message, or <code>null</code> if everything should be persisted as fields. To understand the difference between tags and fields, please read the [following article](https://blog.zhaw.ch/icclab/influxdb-design-guidelines-to-avoid-performance-issues/).
 
+#### preProcess
+In case that you need to preprocess, harmonise or simply update incoming data frames, you can do so by implementing function that takes <code>Map original</code> parameter, and returns <code>Map</code> object. This could prove to be useful if your system is sending time stamps as Strings and you need to convert them into Long first. If you don't want to preprocess your data frames, simply return <code>null</code> and original object will be used instead.
+
 #### shouldPublish
 Return <code>true</code> if your preference is to automatically publish incoming data frames to micro service's exchange, once they have been successfully persisted in time series database. This is useful for cases of stream processing, like UDR micro service automatically pushing data to RC micro service for further processing.
 
@@ -61,6 +64,11 @@ Here we are specifying that class in question is <code>ExternalUDR</code>, numer
             List<String> list = new ArrayList<>();
             list.add("account");
             return list;
+        }
+
+        @Override
+        public Map preProcess(Map original) {
+            return null;
         }
     
         @Override
