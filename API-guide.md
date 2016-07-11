@@ -23,13 +23,13 @@ In order to do so, simply send <code>POST</code> request to the following endpoi
 
 * _http://address:port/**command**_
 
-yet, make sure you are following the same [message format](https://github.com/icclab/cyclops/wiki/Executing-commands) as with command execution using RabbitMQ. There is no real difference in what commands you can use via AMQP and RESTful, both means of delivery will always work.
+Yet, make sure you are following the same [message format](https://github.com/icclab/cyclops/wiki/Executing-commands) as with command execution using RabbitMQ. There is no real difference in what commands you can use via AMQP and RESTful, both means of delivery will always work.
 
 However, RabbitMQ only allows for asynchronous command execution, where if you choose to use RESTful API you will have an option to use 
 
     Messenger.getInstance().restful(object);
 
-for synchronous communication, by [returning](https://github.com/icclab/cyclops/wiki/Executing-commands#rabbitmq) JSON representation of specified object over HTTP.
+For synchronous communication, by [returning](https://github.com/icclab/cyclops/wiki/Executing-commands#rabbitmq) JSON representation of specified object over HTTP.
 
 ## Queries
 Mutated APIs encoding domain specific processes are documented in Rating-Charging-Billing [subpage](https://github.com/icclab/cyclops/wiki/RCB-workflow), where the low level APIs reflecting the underlying storage are available down below.
