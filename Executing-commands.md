@@ -25,7 +25,6 @@ To access time series data you will need to create a query builder with measurem
 
 Because a builder pattern is utilised, you can continue and add another statements:
 
-* <code>select(String field);</code>
 * <code>select(String ... fields);</code>
 * <code>count(String field);</code>
 * <code>where(String key, Object value);</code>
