@@ -26,7 +26,6 @@ To access time series data you will need to create a query builder with measurem
 Because a builder pattern is utilised, you can continue and add another statements:
 
 * <code>select(String ... fields);</code>
-* <code>count(String field);</code>
 * <code>where(String key, Object value);</code>
 * <code>where(String key, String delimiter, Object value);</code>
 * <code>and(String key, Object value);</code>
@@ -37,6 +36,8 @@ Because a builder pattern is utilised, you can continue and add another statemen
 * <code>orderDesc();</code>
 * <code>limit(Integer lmt);</code>
 * <code>offset(Integer off);</code>
+* <code>count(String field);</code>
+* <code>sum(String field);</code>
 
 It is not necessary to specify <code>select(*)</code> as all fields are returned by default, only use <code>select</code> method to slice data, where the same applies to default ascending order.
 
