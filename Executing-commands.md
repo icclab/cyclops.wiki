@@ -31,7 +31,9 @@ Because a builder pattern is utilised, you can continue and add another statemen
 * <code>and(String key, Object value);</code>
 * <code>and(String key, String delimiter, Object value);</code>
 * <code>timeFrom(Long time, TimeUnit unit);</code>
+* <code>afterTime(Long time, TimeUnit unit);</code>
 * <code>timeTo(Long time, TimeUnit unit);</code>
+* <code>beforeTime(Long time, TimeUnit unit);</code>
 * <code>groupBy(String ... keys);</code>
 * <code>orderDesc();</code>
 * <code>limit(Integer lmt);</code>
