@@ -37,7 +37,7 @@ Individual micro services expose their records via <code>GET</code> request on t
 Which means that UDR micro service returns UDR records, RC micro service its CDR records and Billing micro service generated Bills.
 
 ### Filtering
-In order to request UDR, CDR or Bill records only for a selected account, simply add an account name
+In order to request UDR, CDR or Bill records only for a selected account, simply add an account
 
 * _http://address:port/data**?account=martin**_
 
