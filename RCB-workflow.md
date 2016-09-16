@@ -19,7 +19,7 @@ The usage data records are made available to you via RESTful API [paginated quer
 ##### Commands
 If you need to process ingested data points/events and create usage records manually, you can proceed by writing your [own commands](https://github.com/icclab/cyclops/wiki/Executing-commands). 
 
-As the micro services can already process batches of data points, we will be releasing "flush" processing commands very soon.
+
 
 ### RC micro service
 As can be seen in the picture above, RC micro service consists of the following two components:
