@@ -14,7 +14,7 @@ Every single core micro service is [listening](https://github.com/icclab/cyclops
 In case of UDR micro service the usage data records are being stored into InfluxDB time series database and based on developer's [preference](https://github.com/icclab/cyclops/wiki/Incoming-data-structures), published over RabbitMQ.
 
 ##### Queries
-The usage data records are made available to you via RESTful API [paginated queries](https://github.com/icclab/cyclops/wiki/API-guide), where more domain specific APIs are to come.
+The usage data records are made available to you via RESTful API [paginated queries](https://github.com/icclab/cyclops/wiki/API-guide)
 
 ##### Commands
 If you need to process ingested data points/events and create usage records manually, you can proceed by writing your [own commands](https://github.com/icclab/cyclops/wiki/Executing-commands). 
@@ -45,7 +45,7 @@ If you've deployed a rule engine you can simply [send a command](https://github.
 
 Where Billing micro service will ask [Rule engine](https://github.com/icclab/cyclops/wiki/Rule-engine) to prepare an account statement for the specified subject, over the specified time window and by using predefined set of rules.
 
-Created bill will be automatically stored and made available to you over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide). More domain specific and sophisticated API calls are coming very soon!
+Created bill will be automatically stored and made available to you over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
 
 ##### Without Rule engine
 If you decide not to use a rule engine and [configure](https://github.com/icclab/cyclops/wiki/Configuration#influxdb) Billing micro service to use the same database as CDR micro service, then you will be able to generate invoices locally too.
