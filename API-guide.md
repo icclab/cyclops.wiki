@@ -30,7 +30,7 @@ However, RabbitMQ only allows for asynchronous command execution, where if you c
     Messenger.getInstance().restful(object);
 
 ## Queries
-Individual micro services expose their records via <code>GET</code> request on the following endpoint:
+Individual micro services expose their records via <code>GET</code> request on the following endpoint
 
 * _http://address:port/**data**_
 
@@ -42,12 +42,12 @@ In order to request UDR, CDR or Bill records only for a selected account, simply
 * _http://address:port/data**?account=martin**_
 
 ### Pagination
-If you see that what you've received is just a first page of many, you can simply add _page_:
+If you see that what you've received is just a first page of many, you can simply add _page_
 
 * _http://address:port/data?account=martin**&page=2**_
 
 ### Date range
-Optionally you can also specify _from_ and _to_ parameters, either both of them, or just one:
+Optionally you can also specify _from_ and _to_ parameters, either both of them, or just one
 
 * _http://address:port/data**?from=1451650521**_
 * _http://address:port/data**?to=1467375357**_
