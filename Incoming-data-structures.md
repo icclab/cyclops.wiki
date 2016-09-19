@@ -42,7 +42,7 @@ An example would be a Usage Data class for UDR micro service, that corresponds t
         "metadata":{  
             "project_id":"1",
             "resource_id":"A"
-        },
+        }
     }
 
 Here we are specifying that class in question is <code>ExternalUDR</code>, numeric time field is <code>time</code> in <code>TimeUnit.SECONDS</code>, and we want to have <code>account</code> stored as tag (everything else as fields). Also, our preference is to publish this UDR to the next step by broadcasting it over RabbitMQ exchange. 
