@@ -27,8 +27,6 @@ Yet, make sure you are following the same [message format](https://github.com/ic
 
 However, RabbitMQ only allows for asynchronous command execution, where if you choose to use RESTful API you will have an option to use synchronous messaging, by [returning](https://github.com/icclab/cyclops/wiki/Executing-commands#rabbitmq) JSON representation of specified object over HTTP.
 
-    Messenger.getInstance().restful(object);
-
 ## Queries
 Individual micro services expose their records via <code>GET</code> request on the following endpoint
 
