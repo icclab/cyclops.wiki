@@ -5,7 +5,6 @@ Now that you have [installed](https://github.com/icclab/cyclops/wiki/Dependencie
 Based on your underlying system, whether you are measuring CloudStack or OpenStack - both being IaaS, or you have developed your [own collector](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector) for any PaaS, SaaS or IoT scenario, all events and usage records will be processed and persisted by UDR micro service.
 
 ## Rating, Charging and Billing
-
 Every single core micro service is [listening](https://github.com/icclab/cyclops/wiki/Configuration#rabbitmq) on two queues, one being [data queue](https://github.com/icclab/cyclops/wiki/Incoming-data-structures) and second designated for execution of predefined [commands](https://github.com/icclab/cyclops/wiki/Executing-commands).
 
 ![](http://icclab.github.io/cyclops/assets/images/architecture_core_rate.png)
@@ -17,9 +16,16 @@ In case of UDR micro service the usage data records are being stored into Influx
 The usage data records are made available to you via RESTful API [paginated queries](https://github.com/icclab/cyclops/wiki/API-guide)
 
 ##### Commands
-If you need to process ingested data points/events and create usage records manually, you can proceed by writing your [own commands](https://github.com/icclab/cyclops/wiki/Executing-commands). 
+The UDR micro service has a command support for generating UDR records out of available Usage Data frames. Those are automatically downsampled based on source streams (combination of measurement type, account data belongs to, and its unique metadata). In order to request UDR micro service to process Usage Data and generate UDR, as well as push it to the next step (RC micro service, with either [Static Rating](https://github.com/icclab/cyclops/wiki/Static-rating) or [Rule Engine](https://github.com/icclab/cyclops/wiki/Rule-engine)), send the following [command](https://github.com/icclab/cyclops/wiki/Executing-commands):
 
+    {
+        "_class": "GenerateUDR",
+        "broadcast": true,
+        "from": 0,
+        "to": 1514764799
+    }
 
+This way you can control the time period of UDR generation, by sending those commands with consecutive <code>from</code> and <code>to</code> parameters.
 
 ### RC micro service
 As can be seen in the picture above, RC micro service consists of the following two components:
