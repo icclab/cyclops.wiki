@@ -85,6 +85,14 @@ where adding points looks like this
 
 Make sure tags and fields are never <code>null</code>.
 
+##### Creating database points
+In order to create <code>Point.Builder</code> object that will be used for DB point persistence, you can either create it manually or automatically via the following static methods of <code>GenerateDBPoint</code> class:
+
+* <code>Point.Builder fromObject(Object object);</code>
+* <code>Point.Builder fromObjectWithTime(Object object, String timeField, TimeUnit unit);</code>
+* <code>Point.Builder fromObjectWithTags(Object object, List<String> tags);</code>
+* <code>Point.Builder fromObjectWithTimeAndTags(Object object, String timeField, TimeUnit unit, List<String> tags);</code>
+
 #### RabbitMQ
 In order to send messages to micro service's exchanges programatically use <code>Messenger</code> class, where you have these two methods available
 
@@ -94,33 +102,3 @@ In order to send messages to micro service's exchanges programatically use <code
 Where the first one is connected to <code>fanout</code> and the second one to <code>direct</code> exchange. When passing object as argument, do it in a raw format and don't transform it to JSON as that will be done automatically for you.
 
 However, if you are executing commands over [RESTful API](https://github.com/icclab/cyclops/wiki/API-guide#commands) and not by using asynchronous RabbitMQ, simply return a serialisable object and the micro service will output it as JSON.
-
-## Example
-A command that looks into database based on provided parameters and forwards the response to micro service's broadcast exchange and reacts to JSON message on [commands queue] (https://github.com/icclab/cyclops/wiki/Configuration#rabbitmq)
-
-    {  
-        "_class": "BroadcastUsersData",
-        "measurement": "OpenStackCeilometerCPU",
-        "account": "martin"
-    }
-
-would be placed in <code>consume/command/model/</code> and would look like
-
-    import ch.icclab.cyclops.consume.command.Command;
-    import ch.icclab.cyclops.timeseries.InfluxDBClient;
-    import ch.icclab.cyclops.timeseries.QueryBuilder;
-    import ch.icclab.cyclops.publish.Messenger;
-    import java.util.List;
-    import java.util.Map;
-
-    public class BroadcastUsersData extends Command{
-        private String measurement;
-        private String account;
-
-        @Override
-        protected void execute() {
-            QueryBuilder query = new QueryBuilder(measurement).where("account", account);
-            List<Map> list = InfluxDBClient.getInstance().executeQuery(query);
-            Messenger.getInstance().broadcast(list);
-        }
-    }
