@@ -70,6 +70,14 @@ If you decide to persist data sets programatically, start with database creation
 
 * <code>createDatabases(String ... names);</code>
 
+##### Creating database points
+In order to create <code>Point.Builder</code> object that will be used for DB point persistence, you can either create it manually or automatically via <code>GenerateDBPoint</code> class static methods:
+
+* <code>fromObject(Object o);</code>
+* <code>fromObjectWithTime(Object o, String t, TimeUnit u);</code>
+* <code>fromObjectWithTags(Object o, List\<String\> tg);</code>
+* <code>fromObjectWithTimeAndTags(Object o, String t, TimeUnit u, List\<String\> tg);</code>
+
 ##### Persisting data sets
 There are two ways how to persist data points into underlying database, either point by point
 
@@ -84,14 +92,6 @@ where adding points looks like this
 * <code>addPoint(Point.Builder builder);</code>
 
 Make sure tags and fields are never <code>null</code>.
-
-##### Creating database points
-In order to create <code>Point.Builder</code> object that will be used for DB point persistence, you can either create it manually or automatically via <code>GenerateDBPoint</code> class static methods:
-
-* <code>fromObject(Object o);</code>
-* <code>fromObjectWithTime(Object o, String t, TimeUnit u);</code>
-* <code>fromObjectWithTags(Object o, List\<String\> tg);</code>
-* <code>fromObjectWithTimeAndTags(Object o, String t, TimeUnit u, List\<String\> tg);</code>
 
 #### RabbitMQ
 In order to send messages to micro service's exchanges programatically use <code>Messenger</code> class, where you have these two methods available
