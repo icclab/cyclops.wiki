@@ -45,7 +45,7 @@ It is not necessary to specify <code>select(*)</code> as all fields are returned
 
 This is just one of the possible examples:
 
-    QueryBuilder query = new QueryBuilder("CloudStackIPUsageData");
+    QueryBuilder query = new QueryBuilder("OpenStackCeilometerCPU");
     query.timeFrom(1451650521, TimeUnit.SECONDS);
     query.timeTo(1467375357, TimeUnit.SECONDS);
     query.where("account", "martin");
@@ -95,7 +95,7 @@ A command that looks into database based on provided parameters and forwards the
 
     {  
         "_class": "BroadcastUsersData",
-        "measurement": "CloudStackIPUsageData",
+        "measurement": "OpenStackCeilometerCPU",
         "account": "martin"
     }
 
