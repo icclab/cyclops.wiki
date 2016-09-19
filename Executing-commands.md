@@ -86,7 +86,7 @@ where adding points looks like this
 Make sure tags and fields are never <code>null</code>.
 
 ##### Creating database points
-In order to create <code>Point.Builder</code> object that will be used for DB point persistence, you can either create it manually or automatically via the following static methods (returning <code>Point.Builder</code>) of the <code>GenerateDBPoint</code> class:
+In order to create <code>Point.Builder</code> object that will be used for DB point persistence, you can either create it manually or automatically via <code>GenerateDBPoint</code> class static methods:
 
 * <code>fromObject(Object o);</code>
 * <code>fromObjectWithTime(Object o, String t, TimeUnit u);</code>
