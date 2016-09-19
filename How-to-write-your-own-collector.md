@@ -1,9 +1,5 @@
 ## Design
-With RCB Cyclops framework you have generally two options - you may decide to develop a standalone usage collector that is only supposed to send out metrics, and later UDR micro service will process them. Or you can very well select to create those usage records directly in your collector and only feed the UDR micro service with these records.
-
-As example we could use included CloudStack and OpenStack Event collection micro services. If you deploy CloudStack usage collector, it will feed UDR micro service with usage data records directly, where if you run OpenStack Event collection, it will only send collected events into UDR micro service which will be responsible for usage data records creation.
-
-So, how you decide to design your own usage collection service is totally up to you. 
+A usage collection service that sends out usage data into RCB system is designed to communicate directly with UDR micro service. It can communicate over AMQP or HTTP, sending out JSON messages including a specific format.
 
 ## Communication
 It is highly recommended to push data to RCB Cyclops over RabbitMQ, but if it is really necessary you can also utilise HTTP RESTful [data ingestion](https://github.com/icclab/cyclops/wiki/API-guide#data-ingestion). Your first point of contact will be UDR micro service, that will be consuming available data frames over a predetermined [queue](https://github.com/icclab/cyclops/wiki/Configuration#rabbitmq).
