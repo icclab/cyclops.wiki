@@ -88,10 +88,10 @@ Make sure tags and fields are never <code>null</code>.
 ##### Creating database points
 In order to create <code>Point.Builder</code> object that will be used for DB point persistence, you can either create it manually or automatically via the following static methods of <code>GenerateDBPoint</code> class:
 
-* <code>Point.Builder fromObject(Object object);</code>
-* <code>Point.Builder fromObjectWithTime(Object object, String timeField, TimeUnit unit);</code>
-* <code>Point.Builder fromObjectWithTags(Object object, List<String> tags);</code>
-* <code>Point.Builder fromObjectWithTimeAndTags(Object object, String timeField, TimeUnit unit, List<String> tags);</code>
+* <code>Point.Builder fromObject(Object o);</code>
+* <code>Point.Builder fromObjectWithTime(Object o, String t, TimeUnit u);</code>
+* <code>Point.Builder fromObjectWithTags(Object o, List<String> tg);</code>
+* <code>Point.Builder fromObjectWithTimeAndTags(o object, String t, TimeUnit u, List<String> tg);</code>
 
 #### RabbitMQ
 In order to send messages to micro service's exchanges programatically use <code>Messenger</code> class, where you have these two methods available
