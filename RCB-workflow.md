@@ -16,7 +16,7 @@ In case of UDR micro service the usage data records are being stored into Influx
 The usage data records are made available to you via RESTful API [paginated queries](https://github.com/icclab/cyclops/wiki/API-guide)
 
 ##### Commands
-The UDR micro service has a command support for generating UDR records out of available Usage Data frames. Those are automatically downsampled based on source streams (combination of measurement type, account data belongs to, and its unique metadata). In order to request UDR micro service to process Usage Data and generate UDR, as well as push it to the next step (RC micro service, with either [Static Rating](https://github.com/icclab/cyclops/wiki/Static-rating) or [Rule Engine](https://github.com/icclab/cyclops/wiki/Rule-engine)), send the following [command](https://github.com/icclab/cyclops/wiki/Executing-commands):
+The UDR micro service has a command support for generating UDR records out of available Usage Data frames. Those are automatically downsampled based on the combination of measurement type, account data belongs to, and its unique metadata. In order to request UDR micro service to process Usage Data and generate UDR, as well as push it to the next step (RC micro service, with either [Static Rating](https://github.com/icclab/cyclops/wiki/Static-rating) or [Rule Engine](https://github.com/icclab/cyclops/wiki/Rule-engine)), send the following [command](https://github.com/icclab/cyclops/wiki/Executing-commands):
 
     {
         "_class": "GenerateUDR",
