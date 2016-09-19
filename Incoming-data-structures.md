@@ -14,7 +14,7 @@ and create a new class that implements <code>DataMapping</code> interface. The n
 Return <code>String</code> name of the JSON field that holds <code>Long</code> timestamp, or <code>null</code> if you want to have timestamp generated for you automatically.
 
 #### getTimeUnit
-Return <code>TimeUnit</code> of the respective timestamp field, or <code>null</code> if you want to have default behaviour (seconds).
+Return <code>TimeUnit</code> of the respective timestamp field, or <code>null</code> if you want to have default behaviour (automatic generation is based on milliseconds).
 
 #### getTagNames
 Return <code>List\<String\></code> including tag names of your JSON message, or <code>null</code> if everything should be persisted as fields. To understand the difference between tags and fields, please read the [following article](https://blog.zhaw.ch/icclab/influxdb-design-guidelines-to-avoid-performance-issues/).
@@ -23,14 +23,14 @@ Return <code>List\<String\></code> including tag names of your JSON message, or 
 In case that you need to preprocess, harmonise or simply update incoming data frames, you can do so by implementing function that takes <code>Map original</code> parameter, and returns <code>Map</code> object. This could prove to be useful if your system is sending time stamps as Strings and you need to convert them into Long first. If you don't want to preprocess your data frames, simply return <code>null</code> and the original object will be used instead.
 
 #### shouldPublish
-Return <code>true</code> if your preference is to automatically publish incoming data frames to micro service's exchange, once they have been successfully persisted in time series database. This is useful for cases of stream processing, like UDR micro service automatically pushing data to RC micro service for further processing.
+Return <code>true</code> if your preference is to automatically publish incoming data frames to micro service's exchange, once they have been successfully persisted in time series database. This can be useful for cases of stream processing.
 
-A rule of thumb is that if you are working with UDR records and want to have stream processing enabled, let this method return <code>true</code>. If you need to process incoming events first and are developing a [custom command](https://github.com/icclab/cyclops/wiki/Executing-commands), or will be using "flush" commands for batch processing, then return <code>false</code>.
+A rule of thumb is that if you are ingesting Usage Records records in UDR micro service and generating UDR records via GenerateUDR command, then you should have stream processing for this data frame set to <code>false</code>.
 
 #### doNotBroadcastButRoute
 Based on your preference in the previous method, you can select whether you want to have messages published over micro service's broadcast exchange (if returning <code>false</code>), or sent out using a routing key (class name) to its dispatch exchange (for <code>true</code>).
 
-## Example
+## Usage Data
 An example for ExternalUDR class, which corresponds to the following JSON message:
 
     {  
