@@ -22,8 +22,3 @@
 * [Autoscaler](https://github.com/icclab/cyclops/wiki/Autoscaler)
 * [Dashboard](https://github.com/icclab/cyclops/wiki/Dashboard)
 * [Load balancer](https://github.com/icclab/cyclops/wiki/Load-balancer)
-
-### Example scenarios
-* [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack-scenario)
-* [Ceilometer](https://github.com/icclab/cyclops/wiki/Ceilometer-scenario)
-* [OpenStack](https://github.com/icclab/cyclops/wiki/OpenStack-Events-scenario)
