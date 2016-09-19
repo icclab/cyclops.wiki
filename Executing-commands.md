@@ -55,7 +55,7 @@ This is just one of the possible examples:
 The next logical step is to execute prepared query and parse its result.
 
     InfluxDBClient client = new InfluxDBClient();
-    InfluxDBResponse response = client.executeQuery(builder);
+    InfluxDBResponse response = client.executeQuery(query);
 
 <code>InfluxDBResponse</code> object offers you many ways how to access/parse retrieved response:
 * <code>String getTableAsJson();</code>
