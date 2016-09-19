@@ -40,8 +40,8 @@ An example would be a Usage Data class for UDR micro service, that corresponds t
         "usage": 20,
         "unit": "s",
         "metadata": {  
-            "project_id":"1",
-            "resource_id":"A"
+            "project_id": "1",
+            "resource_id": "A"
         }
     }
 
