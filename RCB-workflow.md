@@ -45,7 +45,7 @@ There are currently two ways how to invoke an invoice generation:
 If you've deployed a rule engine you can simply [send a command](https://github.com/icclab/cyclops/wiki/Executing-commands) to Billing micro service with the following format:
 
     {  
-        "_class": "GenericBillRequest",
+        "_class": "BillRequest",
         "subject": "martin",
         "from": 1465047094,
         "to": 1467639096
@@ -54,6 +54,8 @@ If you've deployed a rule engine you can simply [send a command](https://github.
 Where Billing micro service will ask [Rule engine](https://github.com/icclab/cyclops/wiki/Rule-engine) to prepare an account statement for the specified subject, over the specified time window and by using predefined set of rules.
 
 Created bill will be automatically stored and made available to you over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
+
+If you are running a federated use case scenario (multiple providers and different name spaces of user accounts) you can also provide a <code>linked</code> parameter which takes an array of account names, in order for them to be included in a final bill.
 
 ##### Without Rule engine
 If you decide not to use a rule engine and [configure](https://github.com/icclab/cyclops/wiki/Configuration#influxdb) Billing micro service to use the same database as CDR micro service, then you will be able to generate invoices locally too.
@@ -64,33 +66,5 @@ In order to do that simply [send a command](https://github.com/icclab/cyclops/wi
         "_class": "LocalBillRequest",
         "subject": "martin",
         "from": 1465047094,
-        "to": 1467639096,
-        "include":[  
-            "CloudStackIPUsageDataCDR",
-            "ExternalUDRCDR"
-        ]
+        "to": 1467639096
     }
-
-As opposed to a rule engine, which understand semantics of your data by utilising set of rules, here you will need to explicitly specify what should be included in your bill. Once calculation has finished, the created invoice will be stored into the database and made available to you over RESTful API [queries](https://github.com/icclab/cyclops/wiki/API-guide).
-
-Optionally you can also include SLA violations by specifying what percentage should be used:
-
-    "sla":{  
-        "CloudStackIPUsageDataCDR": 20,
-        "ExternalUDRCDR": 5
-    }
-
-Any coupons you have issued to your customers (in amount, not percentage) can be encoded in a bill request as:
-
-    "coupons":{  
-        "CloudStackIPUsageDataCDR": 100,
-        "ExternalUDRCDR": 10
-    }
-
-Overall percentage discount as:
-
-    "discount": 10
-
-As well as potential value added tax:
-
-    "vat": 20
