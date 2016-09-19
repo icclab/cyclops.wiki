@@ -39,7 +39,7 @@ An example would be a Usage Data class for UDR micro service, that corresponds t
         "account": "martin",
         "usage": 20,
         "unit": "s",
-        "metadata":{  
+        "metadata": {  
             "project_id":"1",
             "resource_id":"A"
         }
