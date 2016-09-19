@@ -61,7 +61,7 @@ The next logical step is to execute prepared query and parse its result.
 * <code>String getTableAsJson();</code>
 * <code>String getListOfObjectsAsJson();</code>
 * <code>List getAsListOfType(Class clazz);</code>
-* <code>List<Map> getListOfObjects();</code>
+* <code>List\<Map\> getListOfObjects();</code>
 
 You can also pass a list of query builders into <code>client.executeQuery()</code> if you know you will be doing multiple queries at the same time.
 
