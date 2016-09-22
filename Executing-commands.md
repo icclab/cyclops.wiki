@@ -71,12 +71,14 @@ If you decide to persist data sets programatically, start with database creation
 * <code>createDatabases(String ... names);</code>
 
 ##### Creating database points
-In order to create <code>Point.Builder</code> object that will be used for DB point persistence, you can either create it manually or automatically via <code>GenerateDBPoint</code> class static methods:
+In order to create <code>Point.Builder</code> object that will be used for DB point persistence, you can either create it [manually](https://github.com/influxdata/influxdb-java) or automatically via <code>GenerateDBPoint</code> class static methods:
 
 * <code>fromObject(Object o);</code>
 * <code>fromObjectWithTime(Object o, String t, TimeUnit u);</code>
 * <code>fromObjectWithTags(Object o, List\<String\> tg);</code>
 * <code>fromObjectWithTimeAndTags(Object o, String t, TimeUnit u, List\<String\> tg);</code>
+
+Measurement name will be based on object's <code>_class</code> property.
 
 ##### Persisting data sets
 There are two ways how to persist data points into underlying database, either point by point
