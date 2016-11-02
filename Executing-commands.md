@@ -15,6 +15,11 @@ If you decide to implement your own command, first select which micro service sh
 
 Now you can start developing your command and if you need to pass some arguments, simply register them in the Java class the same way as you would do it in a POJO class, where those object variables will be filled based on their corresponding JSON fields, or left as null/defaults.
 
+#### Configuration
+If you need to access some configuration properties just add new variables to the [configuration file](https://github.com/icclab/cyclops/wiki/Configuration) and map it to a POJO class (don't forget to include a public constructor), like this:
+
+    URLs urls = Loader.extractProperties(URLs.class);
+
 #### InfluxDB
 We will be providing couple of tools for you, one of which is standardised interface for time series data operations.
 
