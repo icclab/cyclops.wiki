@@ -20,5 +20,5 @@
 * [Static rating](https://github.com/icclab/cyclops/wiki/Static-rating)
 * [Rule engine](https://github.com/icclab/cyclops/wiki/Rule-engine)
 * [Autoscaler](https://github.com/icclab/cyclops/wiki/Autoscaler)
-* [Dashboard](https://github.com/icclab/cyclops/wiki/Dashboard)
+* [Dashboard](https://github.com/icclab/cyclops-dashboard)
 * [Load balancer](https://github.com/icclab/cyclops/wiki/Load-balancer)
