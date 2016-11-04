@@ -60,7 +60,7 @@ It is highly recommended to push data in batches, where number of included data 
         },
         {  
             "_class": "OpenStackCeilometerCPU",
-            "time": 1467642128,
+            "time": 1467642129,
             "account": "martin",
             "usage": 50,
             "unit": "s",
