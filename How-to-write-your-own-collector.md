@@ -25,8 +25,11 @@ In case that you omit this time field, a timestamp will be generated on a data f
 #### Recommended fields
 The UDR micro service is capable of persisting any JSON messages, even nested ones. However, it is still a good practice to include an <code>account</code> _String_ field, as well as <code>usage</code> _Double_ and <code>unit</code> _String_ values. Presence of these fields is expected in the GenerateUDR command, that takes these individual UsageData streams and generates an UDR envelope for them.
 
+#### Dashboard usage
+If you intend to use Cyclop's [Dashboard](https://github.com/icclab/cyclops-dashboard) it is highly recommended to include a source inside of metadata field, which represents graph differentiator for individual usage records.
+
 #### Example
-Here you can see an example of DigitalOcean CPU usage
+Here you can see an example of OpenStack Ceilometer CPU usage
     
     {  
         "_class": "OpenStackCeilometerCPU",
@@ -35,8 +38,8 @@ Here you can see an example of DigitalOcean CPU usage
         "usage": 20,
         "unit": "s",
         "metadata": {  
-            "project_id": "1",
-            "resource_id": "A"
+            "source": "VM1",
+            "project_id": "123"
         }
     }
 
@@ -51,8 +54,8 @@ It is highly recommended to push data in batches, where number of included data 
             "usage": 20,
             "unit": "s",
             "metadata": {  
-                "project_id": "1",
-                "resource_id": "A"
+                "source": "VM1",
+                "project_id": "123"
             }
         },
         {  
@@ -62,8 +65,8 @@ It is highly recommended to push data in batches, where number of included data 
             "usage": 50,
             "unit": "s",
             "metadata": {  
-                "project_id": "2",
-                "resource_id": "B"
+                "source": "VM2",
+                "project_id": "456"
             }
         }
     ]
