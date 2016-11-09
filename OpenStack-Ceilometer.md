@@ -2,7 +2,7 @@
 OpenStack Ceilometer collector is written in Java 8 and requires connection to RabbitMQ. To install these dependencies please consult the [installation page](https://github.com/icclab/cyclops/wiki/Dependencies).
 
 ### Relational database
-Ceilometer collector also requires an access to rational database. Even though you can deploy and use any backend database, the default database is PostgreSQL, which you can install and set up with 
+Ceilometer collector also requires an access to a relational database. Even though you can deploy and use any backend database, the default database is PostgreSQL, which you can install and set up with 
 
     cd install
     bash install_postgresql.sh
