@@ -22,7 +22,7 @@ Also frequency of usage generation can be specified by providing schedule time i
 
 * **OpenstackCollectorScheduleTime**=_30000_
 
-If you are running RabbitMQ and Hibernate (PostgreSQL) on the same machine as Openstack collector, then you can left other configuration parameter untouched, as they already point to the localhost.
+If you are running RabbitMQ and Influxdb on the same machine as Openstack collector, then you can left other configuration parameter untouched, as they already point to the localhost.
 
 ### Bindings
 Before starting Openstack event collection it is paramount to bind its exchanges to the RCB Cyclops queues as well as Cyclops queue to the "nova" exchange(the exchange can be reached on the sever with Openstack deployment). In order to do so simply run the following script:
