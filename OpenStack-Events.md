@@ -1,18 +1,26 @@
 ## Installation
-Openstack collector is written in Java 8 and requires connection to RabbitMQ. To install these dependencies please consult the [installation page](https://github.com/icclab/cyclops/wiki/Dependencies).
+Openstack collector is written in Java 8 and requires connection to RabbitMQ and InfluxDB. To install these dependencies please consult the [installation page](https://github.com/icclab/cyclops/wiki/Dependencies).
 
 ### Configuration
-For Openstack collector to function properly you will need to edit <code>config/openstack_event.conf</code> file and specify your Openstack settings, as well as RabbitMQ and Hibernate connection settings, both of which can be accessed remotely.
+For Openstack collector to function properly you will need to edit <code>config/openstack_event.conf</code> file and specify your Openstack settings, as well as RabbitMQ and Influxdb connection settings, both of which can be accessed remotely.
 
 Even though the <code>config/openstack_event.conf</code> file is commented, it is still important to pay attention to:
 
-* **OpenstackCollectorEventStart**=_powering-on_
-* **OpenstackCollectorEventSpawn**=_spawning_
-* **...**
+* **OpenstackCollectorEventRun**=_active_
+* **OpenstackCollectorEventStop**=_stopped_
+* **OpenstackCollectorEventPause**=_paused_
+* **OpenstackCollectorEventDelete**=_deleted_
+* **OpenstackCollectorEventSuspend**=_suspended_
 
-You can also specify what is the first day of import by providing _YYYY-MM-DDTHH:MM:SS_ date:
+These fields are responsible for mapping meters with particular events.
+
+You can also specify what is the first time point of import by providing _YYYY-MM-DDTHH:MM:SS_ date:
 
 * **OpenstackFirstImportDate**=_2016-05-15T20-18-13_
+
+Also frequency of usage generation can be specified by providing schedule time in milliseconds.
+
+* **OpenstackCollectorScheduleTime**=_30000_
 
 If you are running RabbitMQ and Hibernate (PostgreSQL) on the same machine as Openstack collector, then you can left other configuration parameter untouched, as they already point to the localhost.
 
