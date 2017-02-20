@@ -25,7 +25,13 @@ Also frequency of usage generation can be specified by providing schedule time i
 If you are running RabbitMQ and Influxdb on the same machine as Openstack collector, then you can left other configuration parameter untouched, as they already point to the localhost.
 
 ### Bindings
-Before starting Openstack event collection it is paramount to bind its exchanges to the RCB Cyclops queues as well as Cyclops queue to the "nova" exchange(the exchange can be reached on the sever with Openstack deployment). In order to do so simply run the following script:
+Before starting Openstack event collection it is paramount to bind its exchanges to the RCB Cyclops queues as well as Cyclops queue to the Openstack exhanges:
+
+* **cyclops.openstack.nova.data** -> *exchange*: nova, *key*: conductor
+* **cyclops.openstack.neutron.data** -> *exchange*: neutron, *key*: notifications.info
+* **cyclops.openstack.cinder.data** -> *exchange*: openstack, *key*: notifications.info
+
+In order to do so simply run the following script:
 
     bash install/setup_bindings.sh localhost 
 
