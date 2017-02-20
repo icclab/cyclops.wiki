@@ -1,19 +1,6 @@
 ## Installation
 Openstack collector is written in Java 8 and requires connection to RabbitMQ. To install these dependencies please consult the [installation page](https://github.com/icclab/cyclops/wiki/Dependencies).
 
-### Relational database
-Openstack collector also requires an access to rational database. Even though you can deploy and use any backend database, the default database is PostgreSQL, which you can install and set up with 
-
-    cd install
-    bash install_postgresql.sh
-    bash create_database.sh
-
-Do not forget that if you are deploying PostgreSQL on a remote server, you will need to open default port 5432 and enable remote connections via editing the following files
-
-Adding `host  all  all 0.0.0.0/0 md5` to _/etc/postgresql/9.3/main/postgresql.conf_
-
-Adding `listen_addresses = '*'` to _/etc/postgresql/9.3/main/postgresql.conf_ 
-
 ### Configuration
 For Openstack collector to function properly you will need to edit <code>config/openstack_event.conf</code> file and specify your Openstack settings, as well as RabbitMQ and Hibernate connection settings, both of which can be accessed remotely.
 
