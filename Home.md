@@ -21,7 +21,6 @@ The RCB Cyclops framework is a collection of UDR, RC and Billing micro services
 
 ### Supporting services
 * [Static rating](https://github.com/icclab/cyclops/wiki/Static-rating) - used in RC micro service as a rating function
-* [Rule engine](https://github.com/icclab/cyclops/wiki/Rule-engine) - write your own pricing strategies
 * [Autoscaler](https://github.com/icclab/cyclops/wiki/Autoscaler) - autonomously scaling in and out
 * [Dashboard](https://github.com/icclab/cyclops-dashboard) - visualisation and forecasting
 * [Load balancer](https://github.com/icclab/cyclops/wiki/Load-balancer) - forwarding requests to micro services
