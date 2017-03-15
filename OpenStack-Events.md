@@ -1,39 +1,44 @@
 ## Installation
 Openstack collector is written in Java 8 and requires connection to RabbitMQ and InfluxDB. To install these dependencies please consult the [installation page](https://github.com/icclab/cyclops/wiki/Dependencies).
 
+### Bindings
+Cyclops Openstack Event Collector consume and process Openstack messages which are shared between Openstack services externally furthermore this messages are transformed to collector's friendly events(active, pause, suspend etc) and Collector's external scheduler generate usages for particular resourceID/tenantID. Collector needs to have an access to rabbitmq of Openstack controller node(by default port 5672). In order make Collector isolated, secure and independent queues and bindings should be created and configured in rabbitmq of controller node: 
+
+* **cyclops.openstack.nova.data** -> *exchange*: nova, *key*: conductor
+* **cyclops.openstack.neutron.data** -> *exchange*: neutron, *key*: notifications.info
+* **cyclops.openstack.cinder.data** -> *exchange*: openstack, *key*: notifications.info
+
+**NOTE: Nova messages are sent to "nova" exchange by default. Neutron and Cinder messages notifications may need to be configured separately in configuration file. Please follow Openstack documentation to configure services properly.** 
+
+Once bindings are done queues will be populated with openstack messages and consumer of Collector has to point to this queues: 
+
+    # Consumer (RabbitMQ) credentials
+    ConsumerHost=opstck.contr.node.add
+    ConsumerUsername=secureUsername
+    ConsumerPassword=securePass
+    ConsumerPort=5672
+    ConsumerVirtualHost=/
+    ConsumerNovaQueue=cyclops.openstack.nova.data
+    ConsumerCinderQueue=cyclops.openstack.cinder.data
+    ConsumerNeutronQueue=cyclops.openstack.neutron.data
+
+In order to do so simply run the following script:
+
+    bash install/setup_bindings.sh localhost 
 ### Configuration
 For Openstack collector to function properly you will need to edit <code>config/openstack_event.conf</code> file and specify your Openstack settings, as well as RabbitMQ and Influxdb connection settings, both of which can be accessed remotely.
 
 Even though the <code>config/openstack_event.conf</code> file is commented, it is still important to pay attention to:
 
-* **OpenstackCollectorEventRun**=_active_
-* **OpenstackCollectorEventStop**=_stopped_
-* **OpenstackCollectorEventPause**=_paused_
-* **OpenstackCollectorEventDelete**=_deleted_
-* **OpenstackCollectorEventSuspend**=_suspended_
-
-These fields are responsible for mapping meters with particular events.
-
-You can also specify what is the first time point of import by providing _YYYY-MM-DDTHH:MM:SS_ date:
-
 * **OpenstackFirstImportDate**=_2016-05-15T20-18-13_
+
+This field is responsible to the first time point of import by providing _YYYY-MM-DDTHH:MM:SS_ date:
 
 Also frequency of usage generation can be specified by providing schedule time in milliseconds.
 
 * **OpenstackCollectorScheduleTime**=_30000_
 
 If you are running RabbitMQ and Influxdb on the same machine as Openstack collector, then you can left other configuration parameter untouched, as they already point to the localhost.
-
-### Bindings
-Before starting Openstack event collection it is paramount to bind its exchanges to the RCB Cyclops queues as well as Cyclops queue to the Openstack exhanges:
-
-* **cyclops.openstack.nova.data** -> *exchange*: nova, *key*: conductor
-* **cyclops.openstack.neutron.data** -> *exchange*: neutron, *key*: notifications.info
-* **cyclops.openstack.cinder.data** -> *exchange*: openstack, *key*: notifications.info
-
-In order to do so simply run the following script:
-
-    bash install/setup_bindings.sh localhost 
 
 ### Logging
 To have the logging system enabled you need to run the following:
