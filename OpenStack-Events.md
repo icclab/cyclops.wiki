@@ -2,7 +2,7 @@
 Openstack collector is written in Java 8 and is dependent on RabbitMQ and InfluxDB. Information on installing these dependencies is on the [installation page](https://github.com/icclab/cyclops/wiki/Dependencies).
 
 ### Bindings
-Cyclops Openstack Event Collector consume and process Openstack messages which are shared between Openstack services externally furthermore this messages are transformed to collector's friendly events(active, pause, suspend etc) and collector's external scheduler generate usages for particular resourceID/tenantID. Collector needs to have an access to rabbitmq of Openstack controller node(by default port 5672). In order make Collector isolated, secure and independent queues and bindings should be created and configured in rabbitmq of controller node: 
+The Cyclops Openstack Event Collector consumes and processes Openstack messages which are shared between Openstack services externally; furthermore these messages are transformed to collector-friendly events (active, pause, suspend etc) and the collector's external scheduler generate usage information for a particular resourceID/tenantID. The Collector needs to have access to the Rabbitmq bus of the Openstack controller node (by default port 5672). In order to make the Collector isolated, the following secure and independent queues and bindings should be created and configured in Rabbitmq on the controller node: 
 
 * **cyclops.openstack.nova.data** -> *exchange*: nova, *key*: conductor
 * **cyclops.openstack.neutron.data** -> *exchange*: neutron, *key*: notifications.info
