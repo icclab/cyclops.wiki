@@ -2,15 +2,15 @@
 The Openstack collector is written in Java 8 and is dependent on RabbitMQ and InfluxDB. Information on installing these dependencies is on the [installation page](https://github.com/icclab/cyclops/wiki/Dependencies).
 
 ### Bindings
-The Cyclops Openstack Event Collector consumes and processes Openstack messages which are shared between Openstack services externally; further these messages are transformed to collector-friendly events (active, pause, suspend etc) and the collector's external scheduler generates usage information for a particular resourceID/tenantID. The Collector needs to have access to the Rabbitmq bus of the Openstack controller node (by default port 5672). In order to make the Collector isolated (XXX: from what?), the following secure and independent queues and bindings should be created and configured in Rabbitmq on the controller node: 
+The Cyclops Openstack Event Collector consumes and processes Openstack messages which are shared between Openstack services externally; further these messages are transformed to collector-friendly events (active, pause, suspend etc) and the collector's external scheduler generates usage information for a particular resourceID/tenantID. The Collector needs to have access to the Rabbitmq bus of the Openstack controller node (by default port 5672). In order to make the Collector isolated, the following secure and independent queues and bindings should be created and configured in Rabbitmq on the controller node: 
 
 * **cyclops.openstack.nova.data** -> *exchange*: nova, *key*: conductor
 * **cyclops.openstack.neutron.data** -> *exchange*: neutron, *key*: notifications.info
 * **cyclops.openstack.cinder.data** -> *exchange*: openstack, *key*: notifications.info
 
-**NOTE: Nova messages are sent to the "nova" exchange by default. Neutron and Cinder messages notifications may need to be configured separately in configuration file. Please follow Openstack documentation to configure services properly. (XXX: I don't understand this at all).** 
+**NOTE: Nova messages are sent to the "nova" exchange by default. Neutron and Cinder messages notifications may need to be configured separately in configuration file. Please follow Openstack documentation to configure services properly.** 
 
-Once the bindings are done, the Openstack messages will be relayed to the new queues; then it is necessary to point the  Cyclops Collector the new queues (XXX: what file is this in?): 
+Once the bindings are done, the Openstack messages will be relayed to the new queues; then it is necessary to point the  Cyclops Collector the new queues: 
 
     # Consumer (RabbitMQ) credentials
     ConsumerHost=opstck.contr.node.fqdn
@@ -22,14 +22,12 @@ Once the bindings are done, the Openstack messages will be relayed to the new qu
     ConsumerCinderQueue=cyclops.openstack.cinder.data
     ConsumerNeutronQueue=cyclops.openstack.neutron.data
 
-In order to do so (XXX: to do what?) simply run the following script:
+In order to do so simply run the following script:
 
     bash install/setup_bindings.sh localhost
 
-(XXX: what is the point of localhost in the above? Is it a parameter? If so, explain what it is doing and if another value should be chosen in a different case; if it should always be invoked with localhost, why is this a parameter at all? Perhaps this is a scenario where it should be a sensible default???) 
-
 ### Configuration
-For the Openstack collector to function properly you will need to edit the <code>config/openstack_event.conf</code> file and specify your Openstack settings, as well as RabbitMQ and Influxdb connection settings, both of which can be accessed remotely (XXX: does this mean, they don't need to be running on the same node as the collector?).
+For the Openstack collector to function properly you will need to edit the <code>config/openstack_event.conf</code> file and specify your Openstack settings, as well as RabbitMQ and Influxdb connection settings, both of which can be accessed remotely.
 
 Even though the <code>config/openstack_event.conf</code> file is commented, it is still important to pay attention to:
 
@@ -37,11 +35,11 @@ Even though the <code>config/openstack_event.conf</code> file is commented, it i
 
 This field specifies the time before which no accounting or billing information observed on the queues will be processed. It should be specified using the following format: <code>_YYYY-MM-DDTHH:MM:SS_</code>. 
 
-Also the frequency of usage generation (XXX: what is this?) can be specified by providing schedule time in milliseconds (XXX: do we need to specify this in milliseconds - that seems error prone and strange - I would suggest seconds).
+Also the frequency of usage generation can be specified by providing schedule time in milliseconds.
 
 * **OpenstackCollectorScheduleTime**=_30000_
 
-If you are running RabbitMQ and Influxdb on the same machine as the Openstack collector, then you can leave other configuration parameters untouched, as they already point to the localhost. (XXX: what if this is not the case?)
+If you are running RabbitMQ and Influxdb on the same machine as the Openstack collector, then you can leave other configuration parameters untouched, as they already point to the localhost.
 
 ### Logging
 To have the logging system enabled you need to run the following:
