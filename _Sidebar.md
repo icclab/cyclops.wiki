@@ -1,23 +1,3 @@
-### [Prerequisites](https://github.com/icclab/cyclops/wiki/Dependencies)
+### Cyclops 3.0
 
-### Core components
-* [Configuration](https://github.com/icclab/cyclops/wiki/Configuration)
-* [Deployment](https://github.com/icclab/cyclops/wiki/Deployment)
-* [Logging](https://github.com/icclab/cyclops/wiki/Logging)
-* [API guide](https://github.com/icclab/cyclops/wiki/API-guide)
-* [RCB workflow](https://github.com/icclab/cyclops/wiki/RCB-workflow)
-* [Incoming data](https://github.com/icclab/cyclops/wiki/Incoming-data-structures)
-* [Commands](https://github.com/icclab/cyclops/wiki/Executing-commands)
-* [Troubleshooting](https://github.com/icclab/cyclops/wiki/Troubleshooting)
-
-### Usage collectors
-* [CloudStack](https://github.com/icclab/cyclops/wiki/CloudStack)
-* [OpenStack Events](https://github.com/icclab/cyclops/wiki/OpenStack-Events)
-* [OpenStack Ceilometer](https://github.com/icclab/cyclops/wiki/OpenStack-Ceilometer)
-* [Write your own](https://github.com/icclab/cyclops/wiki/How-to-write-your-own-collector)
-
-### Supporting services
-* [Static rating](https://github.com/icclab/cyclops/wiki/Static-rating)
-* [Autoscaler](https://github.com/icclab/cyclops/wiki/Autoscaler)
-* [Dashboard](https://github.com/icclab/cyclops-dashboard)
-* [Load balancer](https://github.com/icclab/cyclops/wiki/Load-balancer)
+### [Cyclops 2.0](https://github.com/icclab/cyclops/wiki/%5Bold%5D-Cyclops-2.0)
