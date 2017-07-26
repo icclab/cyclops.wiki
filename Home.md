@@ -77,7 +77,7 @@ end
 ### Billing rules
 Second rule engine is put between CDR and Billing micro services and expects billing rules via HTTP POST at `IP:PORT/rule` as plain text. The full documentation is available [here](https://github.com/icclab/cyclops/blob/master/Coin/documentation/Documentation.pdf).
 
-Two system rules are necessary, but feel free to add (with higher priority) any discounting and VAT rules you want.
+Two system rules are necessary, first responsible for collecting CDRs based on received Bill request (with priority 50):
 
 ```
 import ch.icclab.cyclops.facts.BillRequest;
@@ -103,6 +103,7 @@ then
 end
 ```
 
+And second rule responsible for broadcasting generated bills (with priority 30):
 ```
 import ch.icclab.cyclops.facts.Bill;
 import java.util.List;
@@ -119,6 +120,8 @@ then
   $bills.forEach(bill->retract(bill));
 end
 ```
+
+Feel free and add your own discounting and tax rules, intercepting the bill generation and broadcasting, working in the priority range of (30, 50).
 
 ### Generating UDRs
 
