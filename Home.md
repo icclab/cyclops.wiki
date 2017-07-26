@@ -1,7 +1,3 @@
-```diff
-+ We are updating this page due to Cyclops 3.0 release.
-```
-
 ### [Architecture diagram](https://raw.githubusercontent.com/icclab/cyclops/gh-pages/_site/assets/images/architecture/v3.png)
 
 ### Prerequisites
@@ -152,3 +148,15 @@ Once the system has UDR records present, the next step is to flush them further.
 This will send data from UDR micro service to first rule engine, apply pricing rules and send generated records to the CDR micro service. CDR records can be listed via `IP:PORT/cdr` endpoint of the CDR micro service. Scope can be limited by adding `time_from`, `time_to`, `metric` and/or `account` URL parameters.
 
 ### Generating Bills
+The last step is to generate bills for a specified accounts, by sending HTTP POST to Billing micro service listening on `IP:PORT/command` endpoint as follows:
+
+```json
+{
+  "command": "GenerateBill",
+  "time_from": 1498867200000,
+  "time_to": 1501545599999,
+  "request": "Martin"
+}
+```
+
+Which will utilize the second rule engine, optionally applying discounts and tax deductions. Generated bills can be then listed via `IP:PORT/cdr` endpoint of the Billing micro service. Scope can be limited by adding `time_from`, `time_to` and/or `account` URL parameters.
