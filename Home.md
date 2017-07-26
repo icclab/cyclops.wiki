@@ -3,7 +3,7 @@
 ### Prerequisites
 * Java 8 and Maven 3
 * PostgreSQL 9.6: set up all database tables as per instructions in `Install/schema.sh`
-* RabbitMQ 3.6: set up queues, exchanges and bindings as per instructions in `Install/bindings.sh` 
+* RabbitMQ 3.6: set up all queues, exchanges and bindings as per instructions in `Install/bindings.sh` 
 
 ### Deployment
 * Execute `mvn package assembly:single` in UDR, CDR, Coin and Billing folders
