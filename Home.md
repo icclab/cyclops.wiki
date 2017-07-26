@@ -35,8 +35,49 @@ Both accept data in JSON and require `metric`, `account`, `usage` and `unit` fie
 }
 ```
 
-
-
 ### Pricing rules
+Rule engine sitting between UDR and CDR micro service expects pricing rules via HTTP POST at `IP:PORT/rule` as plain text. The full documentation is available [here](https://github.com/icclab/cyclops/blob/master/Coin/documentation/Documentation.pdf).
+
+An example pricing rule rating `Storage` metric (3 CHF per unit of storage):
+```
+import ch.icclab.cyclops.facts.Usage;
+import ch.icclab.cyclops.facts.Charge;
+
+rule "Static rating for Storage"
+salience 50
+when
+  $usage: Usage(metric == "Storage") 
+then
+  Charge charge = new Charge($usage);
+  charge.setCharge(3 * $usage.getUsage());
+  charge.setCurrency("CHF");
+
+  retract($usage);
+  insert(charge);
+end
+```
+
+And system rule that always needs to be present:
+```
+import ch.icclab.cyclops.facts.Charge;
+import java.util.List;
+
+global ch.icclab.cyclops.publish.Messenger messenger;
+
+rule "Broadcast charge data"
+salience 20
+when
+  $charge: List( size > 0 ) from collect ( Charge() )
+then
+  messenger.broadcast($charge);
+  $charge.forEach(c->retract(c));
+end
+```
 
 ### Billing rules
+
+### Generating UDRs
+
+### Generating CDRs
+
+### Generating Bills
