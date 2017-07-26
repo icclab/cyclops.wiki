@@ -1,5 +1,3 @@
-# Documentation for Cyclops 2.0 release
-
 ### Prerequisites
 * Java 8 and Maven 3
 * InfluxDB and RabbitMQ
