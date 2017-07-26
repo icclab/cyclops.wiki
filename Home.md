@@ -8,7 +8,7 @@
 ### Deployment
 * Execute `mvn package assembly:single` in UDR, CDR, Coin and Billing folders
 * Fill information and credentials in each microservice's configuration file
-* Start compiled JARs with their respective configuration file `java -jar service.jar service.conf`
+* Start compiled JARs with `java -jar service.jar service.conf`
 
 ### Usage data
 Upload usage data representing consumption of your services/users to the UDR micro service
