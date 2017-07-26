@@ -75,6 +75,50 @@ end
 ```
 
 ### Billing rules
+Second rule engine is put between CDR and Billing micro services and expects billing rules via HTTP POST at `IP:PORT/rule` as plain text. The full documentation is available [here](https://github.com/icclab/cyclops/blob/master/Coin/documentation/Documentation.pdf).
+
+Two system rules are necessary, but feel free to add (with higher priority) any discounting and VAT rules you want.
+
+```
+import ch.icclab.cyclops.facts.BillRequest;
+import ch.icclab.cyclops.facts.Charge;
+import ch.icclab.cyclops.facts.Bill;
+import java.util.List;
+
+rule "Collect CDRs for the Bill Request"
+salience 50
+when
+  $request: BillRequest($accounts: accounts)
+  $CDRs: List(size > 0) from collect (Charge(account memberOf $accounts))
+then
+  // bills for each currency of account\'s CDRs
+  List<Bill> bills = $request.process($CDRs);
+
+  // add bills to the working memory
+  bills.forEach(bill->insert(bill));
+
+  // remove processed CDRs and the bill request
+  $CDRs.forEach(c->retract(c));
+  retract($request);
+end
+```
+
+```
+import ch.icclab.cyclops.facts.Bill;
+import java.util.List;
+
+global ch.icclab.cyclops.publish.Messenger messenger;
+
+rule "Broadcast generated bills"
+salience 30
+when
+  $bills: List(size > 0) from collect (Bill())
+then
+  // broadcast and remove processed bills
+  messenger.broadcast($bills);
+  $bills.forEach(bill->retract(bill));
+end
+```
 
 ### Generating UDRs
 
