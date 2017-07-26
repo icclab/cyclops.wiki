@@ -124,7 +124,7 @@ end
 Feel free and add your own discounting and tax rules, intercepting the bill generation and broadcasting, working in the priority range of (30, 50).
 
 ### Generating UDRs
-Once rules have been added and your collector has sent some usage data in, the next step is to generate UDR records, which can be done by sending HTTP POST at `IP:PORT/command` as follows:
+Once rules have been added and your collector has sent some usage data in, the next step is to generate UDR records, which can be done by sending HTTP POST to UDR micro service at `IP:PORT/command` as follows:
 
 ```json
 {
@@ -136,6 +136,19 @@ Once rules have been added and your collector has sent some usage data in, the n
 
 This consolidates usage data and generates UDRs in the period `time_from` and `time_to` (in milliseconds).
 
+Generated UDRs can be listed via `IP:PORT/udr` endpoint of the UDR micro service. Scope can be limited by adding `time_from`, `time_to`, `metric` and/or `account` URL parameters.
+
 ### Generating CDRs
+Once the system has UDR records present, the next step is to flush them further. This can be achieved by sending HTTP POST to UDR micro service at `IP:PORT/command` in the following format:
+
+```json
+{
+  "command": "FlushUDRs",
+  "time_from": 1501027200000,
+  "time_to": 1501113599999
+}
+```
+
+This will send data from UDR micro service to first rule engine, apply pricing rules and send generated records to the CDR micro service. CDR records can be listed via `IP:PORT/cdr` endpoint of the CDR micro service. Scope can be limited by adding `time_from`, `time_to`, `metric` and/or `account` URL parameters.
 
 ### Generating Bills
