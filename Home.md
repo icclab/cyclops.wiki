@@ -124,6 +124,17 @@ end
 Feel free and add your own discounting and tax rules, intercepting the bill generation and broadcasting, working in the priority range of (30, 50).
 
 ### Generating UDRs
+Once rules have been added and your collector has sent some usage data in, the next step is to generate UDR records, which can be done by sending HTTP POST at `IP:PORT/command` as follows:
+
+```json
+{
+  "command": "GenerateUDRs",
+  "time_from": 1501027200000,
+  "time_to": 1501113599999
+}
+```
+
+This consolidates usage data and generates UDRs in the period `time_from` and `time_to` (in milliseconds).
 
 ### Generating CDRs
 
